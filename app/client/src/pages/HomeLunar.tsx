@@ -98,7 +98,7 @@ export default function HomeLunar() {
               <Eyebrow>Your Forever Endeavor</Eyebrow>
             </Reveal>
             <Reveal delay={120}>
-              <h1 className="mt-8 font-display text-6xl font-medium leading-[1.04] text-bone sm:text-7xl lg:text-8xl">
+              <h1 className="mt-8 font-cinzel text-6xl font-medium leading-[1.04] text-bone sm:text-7xl lg:text-8xl">
                 The moon teaches us that sometimes&hellip;
                 <br />
                 it&rsquo;s not just a{" "}
@@ -133,7 +133,7 @@ export default function HomeLunar() {
               <span className="rounded-full border border-gold/40 px-4 py-1.5 font-cinzel text-xs font-semibold tracking-[0.32em] text-gold transition duration-300 group-hover:border-gold group-hover:shadow-[0_0_24px_rgba(212,175,55,0.35)]">
                 Featured World
               </span>
-              <span className="font-display text-2xl italic text-bone sm:text-3xl">The Trisomy</span>
+              <span className="font-accent text-2xl italic text-bone sm:text-3xl">The Trisomy</span>
               <span className="text-sm text-mist">Music&nbsp;&nbsp;/&nbsp;&nbsp;Mythic Autobiography</span>
             </Link>
           </div>
@@ -147,7 +147,7 @@ export default function HomeLunar() {
               <Eyebrow>01 / What We Do</Eyebrow>
             </Reveal>
             <Reveal delay={100}>
-              <h2 className="mx-auto mt-6 max-w-3xl font-display text-5xl font-medium leading-[1.06] text-bone sm:text-6xl">
+              <h2 className="mx-auto mt-6 max-w-3xl font-cinzel text-5xl font-medium leading-[1.06] text-bone sm:text-6xl">
                 Everything your brand needs,{" "}
                 <em className="italic text-gold">under one roof</em>
               </h2>
@@ -166,7 +166,7 @@ export default function HomeLunar() {
               <Reveal key={card.n} delay={(i % 3) * 110}>
                 <article className="card-lift relative h-full overflow-hidden rounded-2xl border border-white/10 bg-black/60 p-8 backdrop-blur-sm">
                   <span
-                    className="pointer-events-none absolute -top-2 right-4 font-display text-7xl italic text-white/[0.07]"
+                    className="pointer-events-none absolute -top-2 right-4 font-cinzel text-7xl italic text-white/[0.07]"
                     aria-hidden="true"
                   >
                     {card.n}
@@ -194,7 +194,7 @@ export default function HomeLunar() {
                 <Eyebrow>02 / The Offerings</Eyebrow>
               </Reveal>
               <Reveal delay={100}>
-                <h2 className="mx-auto mt-6 max-w-3xl font-display text-5xl font-medium leading-[1.06] text-bone sm:text-6xl">
+                <h2 className="mx-auto mt-6 max-w-3xl font-cinzel text-5xl font-medium leading-[1.06] text-bone sm:text-6xl">
                   Three lines of work,{" "}
                   <em className="italic text-gold">one way in</em>
                 </h2>
@@ -232,7 +232,7 @@ export default function HomeLunar() {
               <Eyebrow>03 / Begin</Eyebrow>
             </Reveal>
             <Reveal delay={100}>
-              <h2 className="mt-6 font-display text-5xl font-medium leading-[1.06] text-bone sm:text-6xl">
+              <h2 className="mt-6 font-cinzel text-5xl font-medium leading-[1.06] text-bone sm:text-6xl">
                 Every world begins <em className="italic text-gold">the same way.</em>
               </h2>
             </Reveal>

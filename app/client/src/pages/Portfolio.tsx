@@ -61,7 +61,7 @@ export default function Portfolio() {
         <div className="relative mx-auto max-w-6xl px-4 sm:px-8 text-center">
           <div className="animate-fade-in-up">
             <p className="font-cinzel text-xs font-semibold tracking-[0.28em] text-gold mb-6">Dossiers</p>
-            <h1 className="font-display text-6xl sm:text-7xl lg:text-8xl font-medium mb-8 leading-[1.05] text-bone text-balance">
+            <h1 className="font-cinzel text-6xl sm:text-7xl lg:text-8xl font-medium mb-8 leading-[1.05] text-bone text-balance">
               Selected Work
             </h1>
             <p className="text-lg md:text-xl text-mist max-w-2xl mx-auto mb-12 leading-relaxed">
@@ -93,7 +93,7 @@ export default function Portfolio() {
                   {/* Content */}
                   <div className={idx % 2 === 0 ? "md:order-2" : "md:order-1"}>
                     <p className="font-cinzel text-xs font-semibold tracking-[0.28em] text-gold mb-4">{study.category}</p>
-                    <h3 className="font-display text-4xl md:text-5xl font-medium mb-6 leading-tight text-bone">{study.title}</h3>
+                    <h3 className="font-cinzel text-4xl md:text-5xl font-medium mb-6 leading-tight text-bone">{study.title}</h3>
                     <div className="space-y-4 mb-8">
                       <div>
                         <p className="text-sm font-semibold text-bone mb-2">Brief</p>

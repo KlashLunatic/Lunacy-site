@@ -31,7 +31,7 @@ export default function NotFound() {
         <p className="mt-8 font-cinzel text-xs font-semibold tracking-[0.28em] text-gold">
           404
         </p>
-        <h1 className="mt-6 font-display text-6xl font-medium text-bone sm:text-7xl text-balance">
+        <h1 className="mt-6 font-cinzel text-6xl font-medium text-bone sm:text-7xl text-balance">
           Lost in the Void
         </h1>
         <p className="mt-6 max-w-md text-lg leading-relaxed text-mist">

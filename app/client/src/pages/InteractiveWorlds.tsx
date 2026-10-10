@@ -62,7 +62,7 @@ export default function InteractiveWorlds() {
           <p className="font-cinzel text-xs font-semibold tracking-[0.28em] text-gold mb-6">
             Original Worlds
           </p>
-          <h1 className="font-display text-5xl sm:text-6xl md:text-7xl font-medium mb-6 leading-[1.08] text-bone text-balance">
+          <h1 className="font-cinzel text-5xl sm:text-6xl md:text-7xl font-medium mb-6 leading-[1.08] text-bone text-balance">
             Interactive Worlds
           </h1>
           <p className="text-lg text-mist max-w-2xl mx-auto mb-12 leading-relaxed">

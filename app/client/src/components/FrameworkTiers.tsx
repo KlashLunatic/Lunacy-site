@@ -15,7 +15,7 @@ export default function FrameworkTiers() {
           className="card-lift flex flex-col rounded-2xl border border-white/10 bg-black/60 p-8 backdrop-blur-sm"
         >
           <p
-            className="text-gold-shine font-display text-4xl italic"
+            className="text-gold-shine font-accent text-4xl italic"
             aria-hidden="true"
           >
             {["I", "II", "III"][i]}

@@ -116,14 +116,14 @@ export function LoadingScreen({ isLoading, onComplete }: LoadingScreenProps) {
       // Draw "LUNACY" text that fades in
       const textAlpha = Math.max(0, (progressVal - 0.5) * 2);
       if (textAlpha > 0) {
-        ctx.font = `300 ${Math.min(w * 0.08, 48)}px "Inter", sans-serif`;
+        ctx.font = `300 ${Math.min(w * 0.08, 48)}px "Montserrat", sans-serif`;
         ctx.textAlign = 'center';
         ctx.textBaseline = 'middle';
         ctx.fillStyle = `rgba(255, 255, 255, ${textAlpha * 0.9})`;
         ctx.letterSpacing = '0.3em';
         ctx.fillText('LUNACY', cx, cy + moonRadius + 60);
 
-        ctx.font = `300 ${Math.min(w * 0.025, 14)}px "Inter", sans-serif`;
+        ctx.font = `300 ${Math.min(w * 0.025, 14)}px "Montserrat", sans-serif`;
         ctx.fillStyle = `rgba(255, 255, 255, ${textAlpha * 0.5})`;
         ctx.letterSpacing = '0.5em';
         ctx.fillText('MEDIA', cx, cy + moonRadius + 90);

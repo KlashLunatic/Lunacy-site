@@ -31,7 +31,7 @@ export default function Services() {
           <p className="font-cinzel text-xs font-semibold tracking-[0.28em] text-gold">
             Studio Services
           </p>
-          <h1 className="mt-6 font-display text-5xl font-medium leading-[1.08] text-bone sm:text-6xl lg:text-7xl text-balance">
+          <h1 className="mt-6 font-cinzel text-5xl font-medium leading-[1.08] text-bone sm:text-6xl lg:text-7xl text-balance">
             The Offerings
           </h1>
           <p className="mx-auto mt-6 max-w-2xl text-lg leading-relaxed text-mist">
@@ -53,7 +53,7 @@ export default function Services() {
               <p className="font-cinzel text-xs font-semibold tracking-[0.28em] text-gold">
                 {["Line A", "Line B", "Line C"][lineIndex]}
               </p>
-              <h2 className="mt-4 font-display text-4xl font-medium text-bone sm:text-5xl">
+              <h2 className="mt-4 font-cinzel text-4xl font-medium text-bone sm:text-5xl">
                 {line.name}
               </h2>
               <p className="mx-auto mt-4 max-w-2xl text-lg leading-relaxed text-mist">
@@ -127,7 +127,7 @@ export default function Services() {
           <p className="font-cinzel text-xs font-semibold tracking-[0.28em] text-gold">
             À La Carte
           </p>
-          <h2 className="mt-6 font-display text-4xl font-medium text-bone sm:text-5xl">
+          <h2 className="mt-6 font-cinzel text-4xl font-medium text-bone sm:text-5xl">
             Need a single piece?
           </h2>
           <p className="mx-auto mt-6 max-w-xl text-lg leading-relaxed text-mist">
@@ -145,7 +145,7 @@ export default function Services() {
           <p className="text-center font-cinzel text-xs font-semibold tracking-[0.28em] text-gold">
             Who We Work With
           </p>
-          <h2 className="mx-auto mt-6 max-w-2xl text-center font-display text-4xl font-medium text-bone sm:text-5xl">
+          <h2 className="mx-auto mt-6 max-w-2xl text-center font-cinzel text-4xl font-medium text-bone sm:text-5xl">
             Built for the never-ordinary
           </h2>
           <div className="mt-12 grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-3">
@@ -168,7 +168,7 @@ export default function Services() {
       {/* CTA */}
       <section className="border-t border-white/10">
         <div className="mx-auto max-w-2xl px-4 py-24 text-center sm:px-8">
-          <h2 className="font-display text-4xl font-medium text-bone sm:text-5xl">
+          <h2 className="font-cinzel text-4xl font-medium text-bone sm:text-5xl">
             Start with First Light
           </h2>
           <p className="mx-auto mt-6 max-w-xl text-lg leading-relaxed text-mist">

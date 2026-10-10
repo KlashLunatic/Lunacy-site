@@ -2,14 +2,23 @@
 @import "tw-animate-css";
 
 @theme {
+  /* Lunacy Media brand palette — see brand book "Object Library" */
+  --color-void: #0a0a0a;
+  --color-ash: #1c1c1c;
+  --color-bone: #e8e5de;
+  --color-antique: #c9b99a;
+  --color-gold: #d4af37;
+  --color-bronze: #8c6d3f;
+
+  /* Brand type hierarchy: H1/H2 Cinzel, H3 Cormorant Garamond,
+     body/labels Montserrat, accents Playfair Display Italic */
   --font-display: "Cormorant Garamond", "Georgia", serif;
   --font-cinzel: "Cinzel", "Georgia", serif;
-  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-accent: "Playfair Display", "Georgia", serif;
+  --font-sans: "Montserrat", ui-sans-serif, system-ui, sans-serif;
 
   --color-coal: #000000;
-  --color-bone: #f2ede3;
   --color-mist: #b9b3a7;
-  --color-gold: #d4af37;
   --color-gold-deep: #a8842c;
   --color-gold-pale: #f6e27a;
 }
@@ -66,16 +75,16 @@
   --chart-4: #d4af37;
   --chart-5: #d4af37;
   --radius: 0.65rem;
-  --background: #000000;
-  --foreground: #f5f5f5;
-  --card: #1a1a1a;
-  --card-foreground: #f5f5f5;
-  --popover: #1a1a1a;
-  --popover-foreground: #f5f5f5;
+  --background: #0a0a0a;
+  --foreground: #e8e5de;
+  --card: #1c1c1c;
+  --card-foreground: #e8e5de;
+  --popover: #1c1c1c;
+  --popover-foreground: #e8e5de;
   --secondary: #2a2a2a;
   --secondary-foreground: #b0b0b0;
   --muted: #666666;
-  --muted-foreground: #999999;
+  --muted-foreground: #c9b99a;
   --accent: #d4af37;
   --accent-foreground: #0a0a0a;
   --destructive: #ff3b30;
@@ -96,16 +105,16 @@
   --primary-foreground: #0a0a0a;
   --sidebar-primary: #d4af37;
   --sidebar-primary-foreground: #0a0a0a;
-  --background: #000000;
-  --foreground: #f5f5f5;
-  --card: #1a1a1a;
-  --card-foreground: #f5f5f5;
-  --popover: #1a1a1a;
-  --popover-foreground: #f5f5f5;
+  --background: #0a0a0a;
+  --foreground: #e8e5de;
+  --card: #1c1c1c;
+  --card-foreground: #e8e5de;
+  --popover: #1c1c1c;
+  --popover-foreground: #e8e5de;
   --secondary: #2a2a2a;
   --secondary-foreground: #b0b0b0;
   --muted: #666666;
-  --muted-foreground: #999999;
+  --muted-foreground: #c9b99a;
   --accent: #d4af37;
   --accent-foreground: #0a0a0a;
   --destructive: #ff3b30;

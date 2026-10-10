@@ -124,7 +124,7 @@ export default function Contact() {
           <p className="font-cinzel text-xs font-semibold tracking-[0.28em] text-gold">
             Begin
           </p>
-          <h1 className="mt-6 font-display text-5xl font-medium leading-[1.08] text-bone sm:text-6xl text-balance">
+          <h1 className="mt-6 font-cinzel text-5xl font-medium leading-[1.08] text-bone sm:text-6xl text-balance">
             Initiate
           </h1>
           <p className="mx-auto mt-6 max-w-xl text-lg leading-relaxed text-mist">
@@ -276,7 +276,7 @@ export default function Contact() {
             </p>
             <a
               href={`mailto:${CONTACT_EMAIL}`}
-              className="mt-4 inline-block font-display text-2xl italic text-bone transition hover:text-gold"
+              className="mt-4 inline-block font-accent text-2xl italic text-bone transition hover:text-gold"
             >
               {CONTACT_EMAIL}
             </a>

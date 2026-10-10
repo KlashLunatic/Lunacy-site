@@ -26,7 +26,7 @@ export default function About() {
           <p className="font-cinzel text-xs font-semibold tracking-[0.28em] text-gold mb-6">
             Mythology
           </p>
-          <h1 className="font-display text-5xl sm:text-6xl md:text-7xl font-medium mb-6 leading-[1.08] text-bone text-balance">
+          <h1 className="font-cinzel text-5xl sm:text-6xl md:text-7xl font-medium mb-6 leading-[1.08] text-bone text-balance">
             The Lunacy Universe
           </h1>
           <p className="text-lg text-muted max-w-2xl mx-auto font-light leading-relaxed">
