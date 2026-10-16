@@ -10,6 +10,7 @@ const LOGOS: { name: string; src: string }[] = [
   { name: "Amazon Music", src: "/images/logos/amazon-music.jpg" },
   { name: "Jelly Belly", src: "/images/logos/jelly-belly.jpg" },
   { name: "Student Price Card", src: "/images/logos/spc.jpg" },
+  { name: "Clinique", src: "/images/logos/clinique.png" },
   { name: "Hendrick's Gin", src: "/images/logos/hendricks-gin.jpg" },
 ];
 
