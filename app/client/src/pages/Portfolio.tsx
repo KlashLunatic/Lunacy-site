@@ -60,7 +60,7 @@ export default function Portfolio() {
         />
         <div className="relative mx-auto max-w-6xl px-4 sm:px-8 text-center">
           <div className="animate-fade-in-up">
-            <p className="font-cinzel text-xs font-semibold tracking-[0.28em] text-gold mb-6">Dossiers</p>
+            <p className="font-cinzel text-xs font-semibold tracking-[0.28em] text-gold mb-6">Case Studies</p>
             <h1 className="font-cinzel text-6xl sm:text-7xl lg:text-8xl font-medium mb-8 leading-[1.05] text-bone text-balance">
               Selected Work
             </h1>

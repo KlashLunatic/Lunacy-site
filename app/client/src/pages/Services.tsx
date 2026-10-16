@@ -36,8 +36,8 @@ export default function Services() {
           </h1>
           <p className="mx-auto mt-6 max-w-2xl text-lg leading-relaxed text-mist">
             Three product lines, one discovery-first path. Every engagement
-            begins with First Light — then builds through Nebula (creation),
-            Neutron (preservation), and Nova (purification).
+            begins with a Discovery Session — then continues with a Build,
+            Ongoing, or Refresh package.
           </p>
         </div>
       </section>
@@ -64,10 +64,10 @@ export default function Services() {
               </p>
             </div>
 
-            {/* First Light */}
+            {/* Discovery Session */}
             <div className="mx-auto mt-10 max-w-3xl rounded-2xl border border-gold/40 bg-gold/[0.05] p-8">
               <p className="font-cinzel text-xs font-semibold tracking-[0.28em] text-gold">
-                First Light — Discovery
+                Discovery Session
               </p>
               <div className="mt-4 flex flex-wrap items-baseline justify-between gap-3">
                 <h3 className="font-display text-2xl font-medium text-bone">
@@ -146,7 +146,7 @@ export default function Services() {
             Who We Work With
           </p>
           <h2 className="mx-auto mt-6 max-w-2xl text-center font-cinzel text-4xl font-medium text-bone sm:text-5xl">
-            Built for the never-ordinary
+            Built for brands that stand out
           </h2>
           <div className="mt-12 grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-3">
             {CLIENT_TYPES.map((client) => (
@@ -169,11 +169,11 @@ export default function Services() {
       <section className="border-t border-white/10">
         <div className="mx-auto max-w-2xl px-4 py-24 text-center sm:px-8">
           <h2 className="font-cinzel text-4xl font-medium text-bone sm:text-5xl">
-            Start with First Light
+            Start with a Discovery Session
           </h2>
           <p className="mx-auto mt-6 max-w-xl text-lg leading-relaxed text-mist">
-            Every new client begins with a First Light discovery engagement — a
-            working session that maps your world and your clearest next move.
+            Every new client begins with a Discovery Session — a
+            working session that maps your brand and your clearest next move.
             The full fee is credited toward your package.
           </p>
           <div className="mt-8">
@@ -182,7 +182,7 @@ export default function Services() {
               onClick={() => trackEvent("project_cta_click", "services_contact_click", "services")}
               className="inline-flex items-center justify-center gap-2 rounded-full border border-gold/60 px-8 py-4 text-base font-medium text-gold transition duration-200 hover:border-gold hover:bg-gold hover:text-coal"
             >
-              Start with First Light <ArrowRight className="h-4 w-4" aria-hidden="true" />
+              Start with a Discovery Session <ArrowRight className="h-4 w-4" aria-hidden="true" />
             </Link>
           </div>
         </div>

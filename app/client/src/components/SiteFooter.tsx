@@ -31,7 +31,7 @@ export default function SiteFooter() {
           </div>
         </div>
         <p className="mt-4 max-w-md text-sm leading-relaxed text-mist">
-          The mythology and worldbuilding studio for ambitious storytellers. Based in
+          The brand identity, music, and storytelling studio for ambitious creators. Based in
           Toronto, Canada.
         </p>
 
@@ -61,7 +61,7 @@ export default function SiteFooter() {
         </nav>
 
         <div className="mt-12 flex flex-col gap-3 border-t border-white/10 pt-8 text-xs text-mist/70 sm:flex-row sm:items-center sm:justify-between">
-          <span>© 2026 Lunacy Media — Forged among the stars.</span>
+          <span>© 2026 Lunacy Media. All rights reserved.</span>
           <a
             href={`mailto:${CONTACT_EMAIL}`}
             className="transition duration-200 hover:text-bone"

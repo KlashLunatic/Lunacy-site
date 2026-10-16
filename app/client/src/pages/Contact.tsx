@@ -30,7 +30,7 @@ export default function Contact() {
   const [honeypot, setHoneypot] = useState("");
 
   const projectTypes = [
-    "First Light discovery session",
+    "Discovery Session",
     "Artist Accelerator",
     "Small Business Web & Brand",
     "Brand Activations",
@@ -122,10 +122,10 @@ export default function Contact() {
         />
         <div className="relative mx-auto max-w-2xl px-4 pb-10 pt-16 text-center sm:px-8 sm:pt-20">
           <p className="font-cinzel text-xs font-semibold tracking-[0.28em] text-gold">
-            Begin
+            Contact
           </p>
           <h1 className="mt-6 font-cinzel text-5xl font-medium leading-[1.08] text-bone sm:text-6xl text-balance">
-            Initiate
+            Start a Project
           </h1>
           <p className="mx-auto mt-6 max-w-xl text-lg leading-relaxed text-mist">
             Tell us where you are and where the work needs to go. We reply

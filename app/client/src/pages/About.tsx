@@ -18,19 +18,19 @@ export default function About() {
           className="absolute inset-0 bg-cover bg-center opacity-40"
           style={{ backgroundImage: "url('/images/moon-texture.webp')" }}
           role="img"
-          aria-label="Lunar surface texture behind the mythology hero"
+          aria-label="Lunar surface texture behind the About hero"
         ></div>
         <div className="absolute inset-0 bg-gradient-to-b from-transparent via-background/40 to-background"></div>
 
         <div className="relative mx-auto max-w-5xl px-4 sm:px-8 py-32 sm:py-40 text-center">
           <p className="font-cinzel text-xs font-semibold tracking-[0.28em] text-gold mb-6">
-            Mythology
+            About
           </p>
           <h1 className="font-cinzel text-5xl sm:text-6xl md:text-7xl font-medium mb-6 leading-[1.08] text-bone text-balance">
-            The Lunacy Universe
+            About Lunacy Media
           </h1>
           <p className="text-lg text-muted max-w-2xl mx-auto font-light leading-relaxed">
-            A mythology of cycles, reflection, and transformation. An archive and an engine.
+            A creative studio for brand identity, music, and original stories — built on the idea that creation is how identity evolves.
           </p>
         </div>
       </section>
@@ -44,7 +44,7 @@ export default function About() {
               Lunacy Media began as a personal survival mechanism before it became a company. It started with a simple realization: that the same forces often labeled as instability—obsession, intensity, emotional depth, and unconventional thinking—were not weaknesses, but creative instruments.
             </p>
             <p className="text-muted mb-6 font-light leading-relaxed">
-              The founding moment wasn't a single event, but a convergence. Music, visual art, storytelling, and symbolism were no longer separate hobbies; they were fragments of a single universe trying to assemble itself. Lunacy was created as the structure to hold that universe.
+              The founding moment wasn't a single event, but a convergence. Music, visual art, storytelling, and symbolism were no longer separate hobbies; they were fragments of a single body of work trying to assemble itself. Lunacy was created as the structure to hold it together.
             </p>
           </div>
 
@@ -57,15 +57,15 @@ export default function About() {
               Just as the moon moves through phases, Lunacy exists to document and create through cycles of evolution. The name is both metaphor and mission statement.
             </p>
             <p className="text-muted mt-6 font-light leading-relaxed">
-              <em>Lunacy Media was founded to build worlds, not just projects.</em>
+              <em>Lunacy Media was founded to build brands and stories, not just one-off projects.</em>
             </p>
           </div>
         </div>
       </section>
 
-      {/* The Mythology */}
+      {/* Our Approach */}
       <section className="mx-auto max-w-5xl px-4 sm:px-8 py-24 border-b border-border">
-        <h2 className="font-display text-4xl font-medium mb-16 text-bone">The Mythology</h2>
+        <h2 className="font-display text-4xl font-medium mb-16 text-bone">Our Approach</h2>
 
         <div className="grid md:grid-cols-2 gap-16 items-start">
           <div>
@@ -75,17 +75,17 @@ export default function About() {
                 At the center of the Lunacy universe is the moon—a symbol of cycles, reflection, illusion, and transformation. The moon does not generate light; it reflects it.
               </p>
               <p className="text-muted mt-4 font-light leading-relaxed">
-                Lunacy Media operates the same way, reflecting internal worlds into external form. Every project is a reflection of psychological truth, emotional precision, and intentional creation.
+                Lunacy Media operates the same way, turning ideas and identity into finished work. Every project is a reflection of psychological truth, emotional precision, and intentional creation.
               </p>
             </div>
 
             <div>
-              <h3 className="font-display text-2xl font-medium mb-4 text-bone">Archetypal Entities</h3>
+              <h3 className="font-display text-2xl font-medium mb-4 text-bone">Characters & Symbols</h3>
               <p className="text-muted font-light leading-relaxed">
-                The Lunacy universe is populated by archetypal entities—figures that represent psychological forces, survival mechanisms, and aspects of identity. These include characters, symbols, and recurring motifs across music, visual art, and narrative projects.
+                Lunacy’s projects are built around recurring characters and symbols—figures that represent psychological forces, survival mechanisms, and aspects of identity. These include characters, symbols, and recurring motifs across music, visual art, and narrative projects.
               </p>
               <p className="text-muted mt-4 font-light leading-relaxed">
-                Each project is not isolated; it is a fragment of a larger cosmology.
+                Each project stands alone, but connects to a larger body of work.
               </p>
             </div>
           </div>
@@ -116,9 +116,9 @@ export default function About() {
           </div>
 
           <div className="pb-8 border-b border-border">
-            <h3 className="font-display text-2xl font-medium mb-4 text-bone">Mythology as Identity</h3>
+            <h3 className="font-display text-2xl font-medium mb-4 text-bone">Story as Identity</h3>
             <p className="text-muted font-light leading-relaxed">
-              Stories are not fiction; they are frameworks for understanding reality. Lunacy treats personal experience, symbolism, and narrative as foundational infrastructure. Mythology is functional, not decorative.
+              Stories are not fiction; they are frameworks for understanding reality. Lunacy treats personal experience, symbolism, and narrative as foundational infrastructure. Story is functional, not decorative.
             </p>
           </div>
 
@@ -144,7 +144,7 @@ export default function About() {
               With a background in marketing, digital media, and experiential storytelling, his approach combines strategic structure with deeply personal narrative. His work is driven by the belief that art is both a mirror and a mechanism—something that reflects identity while actively reshaping it.
             </p>
             <p className="text-muted font-light leading-relaxed">
-              He serves as the architect of the Lunacy universe, overseeing creative direction, worldbuilding, visual identity, and narrative cohesion across all mediums.
+              He leads creative direction across all projects, overseeing worldbuilding, visual identity, and narrative cohesion across all mediums.
             </p>
           </div>
 
@@ -162,7 +162,7 @@ export default function About() {
                 </li>
                 <li className="flex items-start gap-3">
                   <span className="text-[#d4af37] mt-1">•</span>
-                  <span><strong>Creation reshapes the creator</strong> and the world around them.</span>
+                  <span><strong>Creation reshapes the creator</strong> and the people around them.</span>
                 </li>
               </ul>
             </div>
@@ -186,10 +186,10 @@ export default function About() {
         <div className="text-center">
           <h2 className="font-display text-4xl font-medium mb-6 text-bone">Lunacy is Both</h2>
           <p className="text-lg text-muted mb-8 font-light leading-relaxed max-w-2xl mx-auto">
-            An archive and an engine. It documents evolution while actively causing it.
+            An archive and an engine. It documents the work while driving what’s next.
           </p>
           <p className="text-muted mb-12 font-light leading-relaxed max-w-2xl mx-auto">
-            Every project is a reflection of the work that came before and a catalyst for what comes next. The universe expands with intention.
+            Every project is a reflection of the work that came before and a catalyst for what comes next. The work grows with intention.
           </p>
 
           <div className="flex gap-4 justify-center flex-wrap">

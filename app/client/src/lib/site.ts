@@ -57,7 +57,7 @@ export type ProductLine = {
 /**
  * The three product lines. Mirrors the Lunacy Media offers & pricing sheet
  * (v2, Oct 2026) — the sheet is the source of truth; keep this in sync.
- * Discovery-first: every new client enters through a First Light engagement.
+ * Discovery-first: every new client enters through a Discovery Session engagement.
  */
 export const PRODUCT_LINES: ProductLine[] = [
   {
@@ -74,7 +74,7 @@ export const PRODUCT_LINES: ProductLine[] = [
     },
     tiers: [
       {
-        phase: "Nebula — Creation",
+        phase: "Build",
         offer: "Artist Launch",
         price: "Custom scoped",
         priceNote: "quoted per project",
@@ -86,7 +86,7 @@ export const PRODUCT_LINES: ProductLine[] = [
         ],
       },
       {
-        phase: "Neutron — Preservation",
+        phase: "Ongoing",
         offer: "Artist Momentum",
         price: "Custom scoped",
         priceNote: "per month · billed in advance",
@@ -97,7 +97,7 @@ export const PRODUCT_LINES: ProductLine[] = [
         ],
       },
       {
-        phase: "Nova — Purification",
+        phase: "Refresh",
         offer: "Catalog Purification",
         price: "Custom scoped",
         priceNote: "quoted per project",
@@ -109,7 +109,7 @@ export const PRODUCT_LINES: ProductLine[] = [
       },
     ],
     bestFit:
-      "Independent artists ready to treat their career as a coherent world rather than a string of disconnected releases.",
+      "Independent artists ready to treat their career as a coherent brand rather than a string of disconnected releases.",
   },
   {
     id: "small-business",
@@ -125,7 +125,7 @@ export const PRODUCT_LINES: ProductLine[] = [
     },
     tiers: [
       {
-        phase: "Nebula — Creation",
+        phase: "Build",
         offer: "Business Launch",
         price: "Custom scoped",
         priceNote: "quoted per project",
@@ -136,7 +136,7 @@ export const PRODUCT_LINES: ProductLine[] = [
         ],
       },
       {
-        phase: "Neutron — Preservation",
+        phase: "Ongoing",
         offer: "Growth Care",
         price: "Custom scoped",
         priceNote: "per month · billed in advance",
@@ -147,7 +147,7 @@ export const PRODUCT_LINES: ProductLine[] = [
         ],
       },
       {
-        phase: "Nova — Purification",
+        phase: "Refresh",
         offer: "Brand Refresh",
         price: "Custom scoped",
         priceNote: "quoted per project",
@@ -174,7 +174,7 @@ export const PRODUCT_LINES: ProductLine[] = [
     },
     tiers: [
       {
-        phase: "Nebula — Creation",
+        phase: "Build",
         offer: "Activation",
         price: "Custom scoped",
         priceNote: "quoted per project",
@@ -185,7 +185,7 @@ export const PRODUCT_LINES: ProductLine[] = [
         ],
       },
       {
-        phase: "Neutron — Preservation",
+        phase: "Ongoing",
         offer: "Post-Activation Content Engine",
         price: "Custom scoped",
         priceNote: "per month · billed in advance",
@@ -195,7 +195,7 @@ export const PRODUCT_LINES: ProductLine[] = [
         ],
       },
       {
-        phase: "Nova — Purification",
+        phase: "Refresh",
         offer: "Activation Retrospective + Brand Tune-Up",
         price: "Custom scoped",
         priceNote: "quoted per project",
@@ -206,7 +206,7 @@ export const PRODUCT_LINES: ProductLine[] = [
       },
     ],
     bestFit:
-      "Reserve 20–30% of the total activation budget for social and PR amplification — that is the part that makes the moment outlive the night.",
+      "Reserve 20–30% of the total activation budget for social and PR amplification — that is the part that keeps the momentum going long after the event ends.",
   },
 ];
 
@@ -217,8 +217,8 @@ export const FOOTER_COLUMNS: { heading: string; links: { label: string; href: st
     heading: "Studio",
     links: [
       { label: "Work", href: "/work" },
-      { label: "Worlds", href: "/worlds" },
-      { label: "Mythology", href: "/mythology" },
+      { label: "Original IP", href: "/worlds" },
+      { label: "About the Studio", href: "/mythology" },
     ],
   },
   {

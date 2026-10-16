@@ -5,12 +5,12 @@ export default function InteractiveWorlds() {
     {
       name: "TAMMY",
       stage: "MVP in Development",
-      description: "An AI-driven interactive guide to the Lunacy universe",
+      description: "An AI-driven interactive guide to Lunacy's projects",
       features: [
         "Interactive lobby environment",
         "AI-driven conversational interface",
         "Scene-based narrative progression",
-        "Living guide to the Lunacy universe",
+        "Living guide to Lunacy’s projects",
       ],
       timeline: "MVP targeted: 2026",
       status: "Active Development",
@@ -23,7 +23,7 @@ export default function InteractiveWorlds() {
         "Visual environments from the narrative",
         "Expanded narrative portals",
         "Deeper symbolic exploration",
-        "Interactive lore archive",
+        "Interactive story archive",
       ],
       timeline: "Post graphic novel release",
       status: "Planned Expansion",
@@ -36,7 +36,7 @@ export default function InteractiveWorlds() {
         "Modular expansion system",
         "Cross-project narrative integration",
         "Community and collaboration tools",
-        "Persistent world progression",
+        "Persistent story progression",
       ],
       timeline: "Multi-year expansion",
       status: "Infrastructure",
@@ -60,13 +60,13 @@ export default function InteractiveWorlds() {
 
         <div className="relative mx-auto max-w-5xl px-4 sm:px-8 py-40 text-center">
           <p className="font-cinzel text-xs font-semibold tracking-[0.28em] text-gold mb-6">
-            Original Worlds
+            Original IP
           </p>
           <h1 className="font-cinzel text-5xl sm:text-6xl md:text-7xl font-medium mb-6 leading-[1.08] text-bone text-balance">
-            Interactive Worlds
+            Interactive Experiences
           </h1>
           <p className="text-lg text-mist max-w-2xl mx-auto mb-12 leading-relaxed">
-            Explore the Lunacy universe through immersive, AI-driven interactive experiences designed for Gen Z audiences and funder-ready deliverables.
+            Explore Lunacy’s original projects through immersive, AI-driven interactive experiences designed for Gen Z audiences and funder-ready deliverables.
           </p>
           <div className="flex gap-4 justify-center flex-wrap">
             <Button className="bg-[#d4af37] text-black font-medium px-8 py-6 rounded-lg hover:bg-[#c9a02d] transition duration-200 shadow-sm">
@@ -130,7 +130,7 @@ export default function InteractiveWorlds() {
               <li>Ages 16–35</li>
               <li>Fans of immersive storytelling</li>
               <li>Graphic novel and experimental music audiences</li>
-              <li>Individuals interested in mythology and identity</li>
+              <li>Individuals interested in story and identity</li>
             </ul>
           </div>
 
@@ -157,7 +157,7 @@ export default function InteractiveWorlds() {
               <li>Interactive lobby and exploration system</li>
               <li>Branching narrative scenes</li>
               <li>AI-driven character interaction</li>
-              <li>Persistent world progression</li>
+              <li>Persistent story progression</li>
             </ul>
           </div>
 
@@ -181,7 +181,7 @@ export default function InteractiveWorlds() {
           <div className="border-l-2 border-[#d4af37] pl-8">
             <h3 className="font-display text-xl font-medium mb-4 text-bone">TAMMY MVP</h3>
             <p className="text-muted text-sm font-light mb-3">
-              The first interactive world — an AI-driven guide introducing visitors to the Lunacy universe through conversation, exploration, and narrative progression.
+              The first interactive experience — an AI-driven guide introducing visitors to Lunacy’s projects through conversation, exploration, and narrative progression.
             </p>
             <p className="text-xs text-[#d4af37] uppercase tracking-widest font-medium">Target: 2026</p>
           </div>
@@ -209,7 +209,7 @@ export default function InteractiveWorlds() {
         <div className="text-center">
           <h2 className="text-3xl font-light mb-6 tracking-tight">Ready to Explore?</h2>
           <p className="text-muted mb-12 font-light leading-relaxed max-w-2xl mx-auto">
-            TAMMY MVP launches 2026. Collaborators, artists, and developers are invited to shape the future of interactive storytelling within the Lunacy universe.
+            TAMMY MVP launches 2026. Collaborators, artists, and developers are invited to shape the future of interactive storytelling with Lunacy.
           </p>
           <div className="flex gap-4 justify-center flex-wrap">
             <Button className="bg-[#d4af37] text-black font-medium px-8 py-6 rounded-lg hover:bg-[#c9a02d] transition duration-200">

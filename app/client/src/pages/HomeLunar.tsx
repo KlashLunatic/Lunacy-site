@@ -44,36 +44,42 @@ const WHAT_WE_DO = [
     n: "01",
     icon: BookOpen,
     title: "A brand story bible",
+    sub: "Brand Guidelines",
     body: "One clear document covering your story, characters, and rules — so every future project stays consistent, no matter who's working on it.",
   },
   {
     n: "02",
     icon: Compass,
     title: "Direction that stays consistent",
+    sub: "Creative Direction",
     body: "We keep every release, post, and asset pointed at the same story — so nothing you put out ever feels off-brand.",
   },
   {
     n: "03",
     icon: Users,
     title: "One shared playbook",
+    sub: "Shared Briefs",
     body: "Every collaborator — designer, musician, editor — works from the same brief. No lost context, no guesswork, no surprises.",
   },
   {
     n: "04",
     icon: Zap,
     title: "Fast turnaround",
+    sub: "Rapid Production",
     body: "Music, visuals, and interactive work move quickly. Concepts become finished deliverables in days, not months.",
   },
   {
     n: "05",
     icon: Award,
     title: "Investor and grant-ready",
+    sub: "Pitch Decks & Grant Applications",
     body: "Pitch decks and funding applications built with real research behind every claim — the kind that holds up under questions.",
   },
   {
     n: "06",
     icon: Globe,
     title: "Works everywhere you show up",
+    sub: "Cross-Platform Branding",
     body: "Brand, music, film, interactive, print — the same story, told consistently everywhere your audience finds you.",
   },
 ];
@@ -99,22 +105,20 @@ export default function HomeLunar() {
             </Reveal>
             <Reveal delay={120}>
               <h1 className="mt-8 font-cinzel text-6xl font-medium leading-[1.04] text-bone sm:text-7xl lg:text-8xl">
-                The moon teaches us that sometimes&hellip;
-                <br />
-                it&rsquo;s not just a{" "}
-                <em className="text-gold-shine italic">phase</em>.
+                Brand identity, music, and stories that{" "}
+                <em className="text-gold-shine italic">stand out</em>.
               </h1>
             </Reveal>
             <Reveal delay={220}>
               <p className="mx-auto mt-8 max-w-2xl text-lg leading-relaxed text-mist sm:text-xl">
                 Brand identity, worldbuilding, and narrative strategy for artists,
-                founders, and organizations who were never meant to be ordinary.
+                founders, and organizations who want to stand out.
               </p>
             </Reveal>
             <Reveal delay={300}>
               <div className="mt-10 flex flex-col items-center justify-center gap-4 sm:flex-row">
                 <Link href="/contact" className={PILL_GOLD}>
-                  Start with First Light <ArrowRight className="h-4 w-4" aria-hidden="true" />
+                  Start with a Discovery Session <ArrowRight className="h-4 w-4" aria-hidden="true" />
                 </Link>
                 <Link href="/work" className={PILL_GHOST}>
                   View Work
@@ -123,15 +127,15 @@ export default function HomeLunar() {
             </Reveal>
           </div>
 
-          {/* ============ FEATURED WORLD — sits on the moon surface ============ */}
+          {/* ============ FEATURED PROJECT — sits on the moon surface ============ */}
           <div className="relative border-t border-white/10 bg-gradient-to-r from-transparent via-black/55 to-transparent">
             <Link
               href="/worlds"
               className="group mx-auto flex max-w-6xl flex-wrap items-baseline justify-center gap-x-6 gap-y-2 px-4 py-6 sm:px-8"
-              aria-label="Featured world: The Trisomy — Music, Mythic Autobiography"
+              aria-label="Featured project: The Trisomy — Music, Mythic Autobiography"
             >
               <span className="rounded-full border border-gold/40 px-4 py-1.5 font-cinzel text-xs font-semibold tracking-[0.32em] text-gold transition duration-300 group-hover:border-gold group-hover:shadow-[0_0_24px_rgba(212,175,55,0.35)]">
-                Featured World
+                Featured Project
               </span>
               <span className="font-accent text-2xl italic text-bone sm:text-3xl">The Trisomy</span>
               <span className="text-sm text-mist">Music&nbsp;&nbsp;/&nbsp;&nbsp;Mythic Autobiography</span>
@@ -175,6 +179,9 @@ export default function HomeLunar() {
                   <h3 className="mt-6 font-display text-2xl font-medium text-bone">
                     {card.title}
                   </h3>
+                  <p className="mt-2 font-cinzel text-xs font-semibold tracking-[0.28em] text-gold">
+                    {card.sub}
+                  </p>
                   <p className="mt-3 text-[15px] leading-relaxed text-mist">{card.body}</p>
                 </article>
               </Reveal>
@@ -201,15 +208,15 @@ export default function HomeLunar() {
               </Reveal>
               <Reveal delay={180}>
                 <p className="mx-auto mt-6 max-w-2xl text-lg leading-relaxed text-mist">
-                  Artist worlds, small-business brands, and live activations —
-                  every engagement begins with a First Light discovery session,
-                  then builds through creation, preservation, and purification.
+                  Artist brands, small-business brands, and live activations —
+                  every engagement begins with a Discovery Session,
+                  then continues with a Build, Ongoing, or Refresh package.
                 </p>
               </Reveal>
               <Reveal delay={240}>
                 <div className="mt-8">
                   <Link href="/contact" className={PILL_GOLD}>
-                    Start with First Light <ArrowRight className="h-4 w-4" aria-hidden="true" />
+                    Start with a Discovery Session <ArrowRight className="h-4 w-4" aria-hidden="true" />
                   </Link>
                 </div>
               </Reveal>
@@ -233,7 +240,7 @@ export default function HomeLunar() {
             </Reveal>
             <Reveal delay={100}>
               <h2 className="mt-6 font-cinzel text-5xl font-medium leading-[1.06] text-bone sm:text-6xl">
-                Every world begins <em className="italic text-gold">the same way.</em>
+                Every project starts <em className="italic text-gold">the same way.</em>
               </h2>
             </Reveal>
             <Reveal delay={180}>
@@ -245,7 +252,7 @@ export default function HomeLunar() {
             <Reveal delay={240}>
               <div className="mt-10 flex flex-col items-center justify-center gap-4 sm:flex-row">
                 <Link href="/contact" className={PILL_GOLD}>
-                  Start with First Light <ArrowRight className="h-4 w-4" aria-hidden="true" />
+                  Start with a Discovery Session <ArrowRight className="h-4 w-4" aria-hidden="true" />
                 </Link>
                 <Link href="/contact" className={PILL_GHOST}>
                   Talk to the Studio
@@ -254,7 +261,7 @@ export default function HomeLunar() {
             </Reveal>
             <Reveal delay={300}>
               <p className="mx-auto mt-10 max-w-xl text-[15px] leading-relaxed text-mist">
-                Every engagement begins with First Light — a discovery session
+                Every engagement begins with a Discovery Session — a working session
                 that maps your story and your clearest next move. The full fee
                 is credited toward your package.
               </p>

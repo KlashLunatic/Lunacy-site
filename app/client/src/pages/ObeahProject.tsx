@@ -41,7 +41,7 @@ export default function ObeahProject() {
               variant="outline"
               className="border-border px-8 py-6 rounded-lg hover:bg-secondary transition duration-200"
             >
-              Join the Archive
+              Get Updates
             </Button>
           </div>
         </div>
@@ -81,7 +81,7 @@ export default function ObeahProject() {
               </li>
               <li className="flex items-start gap-3">
                 <span className="text-[#d4af37] mt-1">•</span>
-                <span><strong>Mythology as preservation</strong></span>
+                <span><strong>Story as preservation</strong></span>
               </li>
             </ul>
           </div>
@@ -100,7 +100,7 @@ export default function ObeahProject() {
               <span className="text-xs text-[#d4af37] uppercase tracking-widest font-medium">Foundation</span>
             </div>
             <ul className="text-muted text-sm font-light space-y-2">
-              <li>✓ Core universe and mythological framework established</li>
+              <li>✓ Core story world and narrative framework established</li>
               <li>✓ Main character Paraphernalia fully developed</li>
               <li>✓ Chapter One narrative outline finalized</li>
               <li>✓ Panel-by-panel script template created</li>
@@ -129,7 +129,7 @@ export default function ObeahProject() {
             </div>
             <ul className="text-muted text-sm font-light space-y-2">
               <li>→ Chapter One illustrated release</li>
-              <li>→ Companion lore entries and symbolic archive</li>
+              <li>→ Companion story entries and symbolic archive</li>
               <li>→ Chapter Two script development</li>
               <li>→ Expanded character introductions</li>
             </ul>
@@ -178,7 +178,7 @@ export default function ObeahProject() {
         <div className="text-center">
           <h2 className="text-3xl font-light mb-6 tracking-tight">Ready to Enter the Lunacy Universe?</h2>
           <p className="text-muted mb-12 font-light leading-relaxed max-w-2xl mx-auto">
-            Chapter One releases Q2–Q3 2026. Join the archive for early access, lore updates, and exclusive content.
+            Chapter One releases Q2–Q3 2026. Join the mailing list for early access, story updates, and exclusive content.
           </p>
           <div className="flex gap-4 justify-center flex-wrap">
             <Button className="bg-[#d4af37] text-black font-medium px-8 py-6 rounded-lg hover:bg-[#c9a02d] transition duration-200">

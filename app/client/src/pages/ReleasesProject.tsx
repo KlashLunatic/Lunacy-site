@@ -56,7 +56,7 @@ export default function ReleasesProject() {
             Lunacy Releases
           </h1>
           <p className="text-lg text-muted max-w-2xl mx-auto mb-12 font-light leading-relaxed">
-            Every release is both music and narrative infrastructure. Albums and singles introduce characters, archetypes, and mythological forces within the Lunacy universe.
+            Every release is both music and narrative infrastructure. Albums and singles introduce characters, archetypes, and story threads across Lunacy’s projects.
           </p>
           <div className="flex gap-4 justify-center flex-wrap">
             <Button className="bg-[#d4af37] text-black font-medium px-8 py-6 rounded-lg hover:bg-[#c9a02d] transition duration-200 shadow-sm">
@@ -66,7 +66,7 @@ export default function ReleasesProject() {
               variant="outline"
               className="border-border px-8 py-6 rounded-lg hover:bg-secondary transition duration-200"
             >
-              Explore Lore
+              Explore the Story
             </Button>
           </div>
         </div>
@@ -110,7 +110,7 @@ export default function ReleasesProject() {
 
         <div className="mt-12 pt-12 border-t border-border">
           <p className="text-muted font-light leading-relaxed">
-            Additional singles will be released strategically to introduce archetypes and narrative elements before full album releases. Each single serves as a narrative waypoint, deepening the Lunacy universe with every release.
+            Additional singles will be released strategically to introduce archetypes and narrative elements before full album releases. Each single serves as a narrative waypoint, deepening the story with every release.
           </p>
         </div>
       </section>
@@ -134,7 +134,7 @@ export default function ReleasesProject() {
           <div>
             <h3 className="text-lg font-medium mb-6">Narrative Function</h3>
             <p className="text-muted text-sm font-light leading-relaxed">
-              Each sound represents a different environment or archetype within the Lunacy universe. Music acts as both emotional expression and worldbuilding mechanism, introducing characters, psychological states, and mythological forces.
+              Each sound represents a different environment or archetype within Lunacy's projects. Music acts as both emotional expression and storytelling mechanism, introducing characters, psychological states, and story threads.
             </p>
           </div>
         </div>
@@ -174,9 +174,9 @@ export default function ReleasesProject() {
       {/* CTA Section */}
       <section className="mx-auto max-w-5xl px-4 sm:px-8 py-24 border-t border-border">
         <div className="text-center">
-          <h2 className="text-3xl font-light mb-6 tracking-tight">Stay in the Orbit</h2>
+          <h2 className="text-3xl font-light mb-6 tracking-tight">Stay in Touch</h2>
           <p className="text-muted mb-12 font-light leading-relaxed max-w-2xl mx-auto">
-            Get notified when singles drop, albums release, and new chapters unfold. Join thousands of listeners building the Lunacy universe together.
+            Get notified when singles drop, albums release, and new chapters unfold. Join thousands of listeners following Lunacy’s projects.
           </p>
           <Button className="bg-[#d4af37] text-black font-medium px-8 py-6 rounded-lg hover:bg-[#c9a02d] transition duration-200">
             Subscribe for Release Notifications

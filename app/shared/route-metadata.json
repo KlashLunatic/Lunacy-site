@@ -1,51 +1,51 @@
 {
   "/": {
-    "title": "Lunacy Media — The Mythology & Worldbuilding Studio",
-    "description": "Brand identity, worldbuilding, and narrative strategy for artists, founders, and organizations who were never meant to be ordinary.",
-    "ogTitle": "Lunacy Media | Mythology & Worldbuilding Studio",
-    "ogDescription": "Original IP, mythology-driven branding, and worldbuilding across music, graphic novels, interactive experience, and cultural strategy.",
-    "h1": "The moon teaches us that sometimes... it's not just a phase.",
+    "title": "Lunacy Media \u2014 Brand Identity, Music & Storytelling Studio",
+    "description": "Brand identity, music, and storytelling for artists, founders, and organizations who want to stand out.",
+    "ogTitle": "Lunacy Media | Brand Identity, Music & Storytelling Studio",
+    "ogDescription": "Original IP, story-driven branding, and worldbuilding across music, graphic novels, interactive experience, and cultural strategy.",
+    "h1": "Brand identity, music, and stories that stand out.",
     "eyebrow": "Your Forever Endeavor",
-    "intro": "Brand identity, worldbuilding, and narrative strategy for artists, founders, and organizations who were never meant to be ordinary.",
+    "intro": "Brand identity, worldbuilding, and narrative strategy for artists, founders, and organizations who want to stand out.",
     "sections": [
       {
-        "heading": "Worlds with a point of view",
-        "body": "We connect music, original IP, visual systems, and immersive experiences into coherent mythologies that people can enter and remember."
+        "heading": "Brands with a point of view",
+        "body": "We connect music, original IP, visual systems, and immersive experiences into coherent brands that people can enter and remember."
       }
     ],
     "image": "/images/moon-hero.webp"
   },
   "/studio": {
     "title": "Studio Services | Lunacy Media",
-    "description": "Four stages, from first conversation to ongoing direction — Nebula, Neutron, Nova, and Orbit. Clear scope, clear price.",
+    "description": "Three product lines, starting with a Discovery Session, then Build, Ongoing, or Refresh packages. Clear scope, clear price.",
     "ogTitle": "Studio Services | Lunacy Media",
-    "ogDescription": "Narrative identity, worldbuilding, digital experiences, music, and creative direction for culturally resonant brands and artists.",
+    "ogDescription": "Brand identity, worldbuilding, digital experiences, music, and creative direction for culturally resonant brands and artists.",
     "h1": "Studio Services",
     "eyebrow": "LUNACY CREATIVE STUDIO",
     "intro": "Lunacy develops foundational identities, narrative systems, and full creative ecosystems for work that needs to hold attention and meaning.",
     "sections": [
       {
-        "heading": "Nebula — Foundational Identity",
+        "heading": "Build \u2014 Launch Packages",
         "body": "Strategic positioning, visual identity systems, brand guidelines, and logos for ideas in their first visible form."
       },
       {
-        "heading": "Neutron — Narrative Brand System",
-        "body": "Web design, interactive experiences, user experience design, and technical implementation that give a story a durable structure."
+        "heading": "Ongoing \u2014 Monthly Support",
+        "body": "Web design, interactive experiences, user experience design, and technical implementation that give a brand a durable structure, plus monthly content and maintenance."
       },
       {
-        "heading": "Nova — Full Creative Ecosystem",
-        "body": "An integrated world of identity, mythology, characters, cultural strategy, and multi-disciplinary production."
+        "heading": "Refresh \u2014 Audit & Refresh",
+        "body": "An integrated refresh of identity, story, characters, cultural strategy, and multi-disciplinary production."
       }
     ],
     "image": "/images/moon-texture.webp"
   },
   "/work": {
     "title": "Selected Work | Lunacy Media",
-    "description": "Selected case studies from Lunacy Media — experiential brand activations, digital campaign direction, and worldbuilding work.",
+    "description": "Selected case studies from Lunacy Media \u2014 experiential brand activations, digital campaign direction, and brand storytelling work.",
     "ogTitle": "Selected Work | Lunacy Media",
     "ogDescription": "Campaigns, activations, and creative projects showcasing Lunacy Media's approach to building culturally resonant brand experiences.",
     "h1": "Selected Work",
-    "eyebrow": "DOSSIERS",
+    "eyebrow": "CASE STUDIES",
     "intro": "A selection of campaigns, activations, and creative projects that showcase our approach to building culturally resonant brand experiences.",
     "sections": [
       {
@@ -61,19 +61,19 @@
         "body": "Experiential environments integrating sound, visuals, and physical presence to create immersive brand moments."
       },
       {
-        "heading": "Lunacy Media — Original Campaign & Worldbuilding",
+        "heading": "Lunacy Media \u2014 Original Campaign & Worldbuilding",
         "body": "Cohesive brand identity, visual systems, narrative architecture, and campaign rollout strategy across all platforms."
       }
     ]
   },
   "/worlds": {
-    "title": "Original Worlds | Lunacy Media",
-    "description": "Explore Lunacy Media original worlds across music, graphic novels, and immersive experiences, including The Trisomy, Obeah, and Tammy.",
-    "ogTitle": "Original Worlds | Lunacy Media",
+    "title": "Original IP | Lunacy Media",
+    "description": "Explore Lunacy Media original IP across music, graphic novels, and immersive experiences, including The Trisomy, Obeah, and Tammy.",
+    "ogTitle": "Original IP | Lunacy Media",
     "ogDescription": "Original intellectual property across music, graphic novels, and immersive experiences that continues to evolve across mediums.",
-    "h1": "Original Worlds",
+    "h1": "Original IP",
     "eyebrow": "ORIGINAL IP / MULTIMEDIA UNIVERSES",
-    "intro": "Lunacy develops original intellectual property as complete universes that exist across multiple mediums and keep evolving.",
+    "intro": "Lunacy develops original intellectual property as complete bodies of work that exist across multiple mediums and keep evolving.",
     "sections": [
       {
         "heading": "The Trisomy",
@@ -91,21 +91,21 @@
     "image": "/images/worlds-hero.webp"
   },
   "/mythology": {
-    "title": "Lunacy Mythology | Lunacy Media",
-    "description": "Learn the story and core beliefs behind Lunacy Media: emotional truth, functional mythology, evolving identity, and creativity as an evolutionary force.",
-    "ogTitle": "Lunacy Mythology | Lunacy Media",
-    "ogDescription": "The story of Lunacy Media, its core beliefs, and the mythology behind its creative practice.",
-    "h1": "Lunacy Mythology",
+    "title": "About Lunacy Media | Lunacy Media",
+    "description": "Learn the story and core beliefs behind Lunacy Media: emotional truth, story-driven branding, evolving identity, and creativity as an evolutionary force.",
+    "ogTitle": "About Lunacy Media | Lunacy Media",
+    "ogDescription": "The story of Lunacy Media, its core beliefs, and the thinking behind its creative practice.",
+    "h1": "About Lunacy Media",
     "eyebrow": "ORIGIN / BELIEFS / VISION",
-    "intro": "Lunacy Media began as a long-term archive of evolution: a practice of building worlds that hold emotional truth, strategy, and collective possibility together.",
+    "intro": "Lunacy Media began as a long-term archive of evolution: a practice of building brands and stories that hold emotional truth, strategy, and collective possibility together.",
     "sections": [
       {
         "heading": "Emotional truth has structural power",
-        "body": "The deepest truths about human experience can be encoded into systems, brands, and worlds."
+        "body": "The deepest truths about human experience can be encoded into systems and brands."
       },
       {
-        "heading": "Mythology is functional, not fiction",
-        "body": "Every identity and world operates through myths. Lunacy makes those frameworks visible and useful."
+        "heading": "Story is functional, not fiction",
+        "body": "Every identity and project operates through stories. Lunacy makes those frameworks visible and useful."
       },
       {
         "heading": "Identity is continuously constructed",
@@ -115,21 +115,21 @@
     "image": "/images/moon-texture.webp"
   },
   "/contact": {
-    "title": "Initiate a Project | Lunacy Media",
-    "description": "Contact Lunacy Media in Toronto, Canada to discuss mythology-led creative direction, original IP, identity systems, music, and immersive digital experiences.",
-    "ogTitle": "Initiate a Project | Lunacy Media",
-    "ogDescription": "Tell Lunacy Media what you are building, what feels unresolved, and what you want people to believe when they encounter your world.",
-    "h1": "Initiate a Project",
-    "eyebrow": "THE FIRST PAGE OF THE MYTHOS BRIEF",
-    "intro": "Tell us what you are building, what feels unresolved, and what you want people to believe when they encounter the world around your work.",
+    "title": "Start a Project | Lunacy Media",
+    "description": "Contact Lunacy Media in Toronto, Canada to discuss story-driven creative direction, original IP, identity systems, music, and immersive digital experiences.",
+    "ogTitle": "Start a Project | Lunacy Media",
+    "ogDescription": "Tell Lunacy Media what you are building, what feels unresolved, and what you want people to take away from your brand.",
+    "h1": "Start a Project",
+    "eyebrow": "START A PROJECT",
+    "intro": "Tell us what you are building, what feels unresolved, and what you want people to take away from your brand.",
     "sections": [
       {
-        "heading": "The Signal",
+        "heading": "Contact",
         "body": "Lunacy Media is based in Toronto, Ontario, Canada. Email: info@lunacymedia.ca."
       },
       {
         "heading": "Response",
-        "body": "Every signal is read with care. If the fit is there, you will hear back within 24 business hours."
+        "body": "Every message is read with care. If the fit is there, you will hear back within 24 business hours."
       }
     ]
   }

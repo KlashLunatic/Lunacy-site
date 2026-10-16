@@ -2,7 +2,7 @@ import { ArrowRight } from "lucide-react";
 import { Link } from "wouter";
 
 /**
- * Branded 404 — "Lost in the Void".
+ * 404 — Page Not Found.
  */
 export default function NotFound() {
   return (
@@ -32,11 +32,11 @@ export default function NotFound() {
           404
         </p>
         <h1 className="mt-6 font-cinzel text-6xl font-medium text-bone sm:text-7xl text-balance">
-          Lost in the Void
+          Page Not Found
         </h1>
         <p className="mt-6 max-w-md text-lg leading-relaxed text-mist">
-          This page drifted beyond the edge of the map. The worlds you&rsquo;re
-          looking for are still out there.
+          This page doesn&rsquo;t exist or was moved. The work you&rsquo;re
+          looking for is still here.
         </p>
         <div className="mt-10">
           <Link

@@ -3,8 +3,8 @@ import { PRODUCT_LINES } from "@/lib/site";
 /**
  * The three product lines — shared by the homepage and /studio so the
  * offering vocabulary can never drift apart again. Mirrors the offers &
- * pricing sheet (v2): every line opens with a First Light discovery
- * engagement, then builds through Nebula, Neutron, and Nova.
+ * pricing sheet (v2): every line opens with a Discovery Session
+ * engagement, then Build, Ongoing, and Refresh packages.
  */
 export default function FrameworkTiers() {
   return (
@@ -29,7 +29,7 @@ export default function FrameworkTiers() {
 
           <div className="mt-6 rounded-xl border border-gold/30 bg-gold/[0.06] p-5 text-left">
             <p className="font-cinzel text-[10px] font-semibold tracking-[0.28em] text-gold">
-              FIRST LIGHT — DISCOVERY
+              DISCOVERY SESSION
             </p>
             <p className="mt-2 text-[15px] font-medium text-bone">
               {line.firstLight.name}
@@ -58,7 +58,7 @@ export default function FrameworkTiers() {
           </ul>
 
           <p className="mt-6 text-xs leading-relaxed text-mist/70">
-            Every engagement begins with First Light — the full fee is credited
+            Every engagement begins with a Discovery Session — the full fee is credited
             toward the package.
           </p>
         </article>
