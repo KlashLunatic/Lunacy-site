@@ -1,5 +1,6 @@
 import { ArrowRight } from "lucide-react";
 import { Button } from "@/components/ui/button";
+import LogoMarquee from "@/components/LogoMarquee";
 
 /**
  * Design Philosophy: Luxury Minimal (Apple-Inspired)
@@ -180,6 +181,9 @@ export default function About() {
           This structure allows Lunacy to remain cohesive in vision while flexible in execution. As Lunacy expands, it will evolve into a multidisciplinary creative studio working across media, technology, and immersive experience.
         </p>
       </section>
+
+      {/* Brands marquee */}
+      <LogoMarquee />
 
       {/* Archive & Engine */}
       <section className="mx-auto max-w-5xl px-4 sm:px-8 py-24">
