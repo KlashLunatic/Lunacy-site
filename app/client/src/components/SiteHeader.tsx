@@ -34,7 +34,7 @@ export default function SiteHeader() {
           href="/contact"
           className="rounded-full border border-gold/50 px-5 py-2 text-sm font-medium text-gold transition duration-200 hover:border-gold hover:bg-gold hover:text-black hover:shadow-[0_0_24px_rgba(212,175,55,0.35)]"
         >
-          Contact
+          Start a Project
         </a>
       </nav>
     </header>

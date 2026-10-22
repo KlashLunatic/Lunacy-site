@@ -105,14 +105,15 @@ export default function HomeLunar() {
             </Reveal>
             <Reveal delay={120}>
               <h1 className="mt-8 font-cinzel text-6xl font-medium leading-[1.04] text-bone sm:text-7xl lg:text-8xl">
-                Brand identity, music, and stories that{" "}
-                <em className="text-gold-shine italic">stand out</em>.
+                Make your brand a{" "}
+                <em className="text-gold-shine italic">world</em> people want to
+                enter.
               </h1>
             </Reveal>
             <Reveal delay={220}>
               <p className="mx-auto mt-8 max-w-2xl text-lg leading-relaxed text-mist sm:text-xl">
-                Brand identity, worldbuilding, and narrative strategy for artists,
-                founders, and organizations who want to stand out.
+                Brand identity, storytelling, and creative direction for artists
+                and ambitious brands who refuse to blend in.
               </p>
             </Reveal>
             <Reveal delay={300}>
@@ -253,9 +254,6 @@ export default function HomeLunar() {
               <div className="mt-10 flex flex-col items-center justify-center gap-4 sm:flex-row">
                 <Link href="/contact" className={PILL_GOLD}>
                   Start with a Discovery Session <ArrowRight className="h-4 w-4" aria-hidden="true" />
-                </Link>
-                <Link href="/contact" className={PILL_GHOST}>
-                  Talk to the Studio
                 </Link>
               </div>
             </Reveal>

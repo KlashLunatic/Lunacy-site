@@ -10,12 +10,13 @@
   --color-gold: #d4af37;
   --color-bronze: #8c6d3f;
 
-  /* Brand type hierarchy: H1/H2 Cinzel, H3 Cormorant Garamond,
-     body/labels Montserrat, accents Playfair Display Italic */
-  --font-display: "Cormorant Garamond", "Georgia", serif;
-  --font-cinzel: "Cinzel", "Georgia", serif;
-  --font-accent: "Playfair Display", "Georgia", serif;
-  --font-sans: "Montserrat", ui-sans-serif, system-ui, sans-serif;
+  /* Italiana — chosen Oct 22, 2026: H1/H2/H3 Italiana, body/labels
+     Jost, accents Cormorant Garamond Italic. Replaces the previous
+     Cinzel / Cormorant / Montserrat / Playfair system. */
+  --font-display: "Italiana", "Georgia", serif;
+  --font-cinzel: "Italiana", "Georgia", serif;
+  --font-accent: "Cormorant Garamond", "Georgia", serif;
+  --font-sans: "Jost", ui-sans-serif, system-ui, sans-serif;
 
   --color-coal: #000000;
   --color-mist: #b9b3a7;
@@ -638,4 +639,11 @@ a:hover::before, button:hover::before {
     transform: none;
     transition: none;
   }
+}
+
+/* Visible keyboard focus (ChatGPT exercise fix): links and buttons
+   previously only changed on hover; keyboard users get a gold outline. */
+a:focus-visible, button:focus-visible, [role="button"]:focus-visible {
+  outline: 2px solid #d4af37;
+  outline-offset: 3px;
 }

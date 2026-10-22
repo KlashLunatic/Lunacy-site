@@ -165,6 +165,69 @@ export default function Services() {
         </div>
       </section>
 
+      {/* FAQ — answers drawn only from facts already on the site */}
+      <section className="border-t border-white/10">
+        <div className="mx-auto max-w-3xl px-4 py-24 sm:px-8">
+          <p className="text-center font-cinzel text-xs font-semibold tracking-[0.28em] text-gold">
+            Frequently Asked Questions
+          </p>
+          <h2 className="mx-auto mt-6 text-center font-cinzel text-4xl font-medium text-bone sm:text-5xl">
+            Before you reach out
+          </h2>
+          <div className="mt-12 space-y-10 text-left">
+            <div>
+              <h3 className="font-display text-2xl font-medium text-bone">
+                What does Lunacy Media do?
+              </h3>
+              <p className="mt-3 leading-relaxed text-mist">
+                Brand identity, music, and storytelling for artists, founders,
+                and organizations — across Artist Accelerator, Small Business
+                Web &amp; Brand, and Activations.
+              </p>
+            </div>
+            <div>
+              <h3 className="font-display text-2xl font-medium text-bone">
+                Do I need to know exactly what I want before reaching out?
+              </h3>
+              <p className="mt-3 leading-relaxed text-mist">
+                No. Every engagement begins with a Discovery Session, a working
+                session that maps your brand and your clearest next move.
+              </p>
+            </div>
+            <div>
+              <h3 className="font-display text-2xl font-medium text-bone">
+                How much does it cost?
+              </h3>
+              <p className="mt-3 leading-relaxed text-mist">
+                Discovery Sessions are $750 for the Artist Diagnostic, $950 for
+                the Brand &amp; Web Audit, and $1,500 for the Activation
+                Concept Sprint, each fully credited toward its package or
+                activation. Packages beyond Discovery are custom scoped.
+              </p>
+            </div>
+            <div>
+              <h3 className="font-display text-2xl font-medium text-bone">
+                Can you help with just one piece, not a full package?
+              </h3>
+              <p className="mt-3 leading-relaxed text-mist">
+                Yes. Standalone work is available — recording, mixing, music
+                videos, websites, identity, SEO, and more. Packages remain the
+                better-value path.
+              </p>
+            </div>
+            <div>
+              <h3 className="font-display text-2xl font-medium text-bone">
+                Do you work with existing brands?
+              </h3>
+              <p className="mt-3 leading-relaxed text-mist">
+                Yes. Refresh packages audit and refresh an existing identity,
+                catalog, or brand.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
       {/* CTA */}
       <section className="border-t border-white/10">
         <div className="mx-auto max-w-2xl px-4 py-24 text-center sm:px-8">

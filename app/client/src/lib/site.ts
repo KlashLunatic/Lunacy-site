@@ -218,23 +218,13 @@ export const FOOTER_COLUMNS: { heading: string; links: { label: string; href: st
     links: [
       { label: "Work", href: "/work" },
       { label: "Original IP", href: "/worlds" },
-      { label: "About the Studio", href: "/mythology" },
     ],
   },
   {
     heading: "Company",
     links: [
       { label: "About", href: "/mythology" },
-      { label: "Team", href: "/team" },
-      { label: "Journal", href: "/journal" },
-    ],
-  },
-  {
-    heading: "Legal",
-    links: [
-      { label: "Privacy", href: "/privacy" },
-      { label: "Terms", href: "/terms" },
-      { label: "Licensing", href: "/licensing" },
+      { label: "Start a Project", href: "/contact" },
     ],
   },
 ];

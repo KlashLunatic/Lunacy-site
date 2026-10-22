@@ -26,6 +26,7 @@ const absoluteUrl = (route) => `https://lunacymedia.ca${route === "/" ? "/" : ro
 
 function metadataHead(route, page) {
   const canonical = absoluteUrl(route);
+  const imageUrl = `https://lunacymedia.ca${page.image || "/images/moon-hero.webp"}`;
   return `<!-- ROUTE_METADATA_START -->
     <title>${escapeHtml(page.title)}</title>
     <meta name="description" content="${escapeHtml(page.description)}" />
@@ -35,9 +36,11 @@ function metadataHead(route, page) {
     <meta property="og:description" content="${escapeHtml(page.ogDescription)}" />
     <meta property="og:url" content="${canonical}" />
     <meta property="og:site_name" content="Lunacy Media" />
+    <meta property="og:image" content="${imageUrl}" />
     <meta name="twitter:card" content="summary_large_image" />
     <meta name="twitter:title" content="${escapeHtml(page.ogTitle)}" />
     <meta name="twitter:description" content="${escapeHtml(page.ogDescription)}" />
+    <meta name="twitter:image" content="${imageUrl}" />
     <!-- ROUTE_METADATA_END -->`;
 }
 
