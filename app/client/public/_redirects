@@ -1,0 +1,8 @@
+/api/trpc/* /.netlify/functions/server/:splat 200
+/studio /studio/index.html 200
+/work /work/index.html 200
+/worlds /worlds/index.html 200
+/mythology /mythology/index.html 200
+/contact /contact/index.html 200
+/discovery /discovery/index.html 200
+/* /index.html 200

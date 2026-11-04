@@ -14,6 +14,7 @@ import ObeahProject from "./pages/ObeahProject";
 import ReleasesProject from "./pages/ReleasesProject";
 import InteractiveWorlds from "./pages/InteractiveWorlds";
 import Contact from "./pages/Contact";
+import Discovery from "./pages/Discovery";
 
 function Router() {
   // make sure to consider if you need authentication for certain routes
@@ -31,6 +32,7 @@ function Router() {
       <Route path={"/releases"} component={ReleasesProject} />
       <Route path={"/interactive-worlds"} component={InteractiveWorlds} />
       <Route path={"/contact"} component={Contact} />
+      <Route path={"/discovery"} component={Discovery} />
       <Route path={"/404"} component={NotFound} />
       {/* Final fallback route */}
       <Route component={NotFound} />

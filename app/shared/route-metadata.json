@@ -132,5 +132,45 @@
         "body": "Every message is read with care. If the fit is there, you will hear back within 24 business hours."
       }
     ]
+  },
+  "/discovery": {
+    "title": "Discovery Session | Lunacy Media",
+    "description": "Every Lunacy Media engagement starts with a Discovery Session: Artist Diagnostic $750, Brand & Web Audit $950, or Activation Concept Sprint $1,500, each fully credited toward its package.",
+    "ogTitle": "Discovery Session | Lunacy Media",
+    "ogDescription": "Before a package is scoped, Lunacy diagnoses the world as it stands — and you leave with a written direction, whether or not you build together.",
+    "h1": "Every engagement starts here.",
+    "eyebrow": "DISCOVERY SESSION",
+    "intro": "Before a package is scoped, we diagnose the world as it stands — and you leave with a written direction, whether or not we build together.",
+    "sections": [
+      {
+        "heading": "How it works",
+        "body": "Start a Project, complete a short pre-work brief, meet for a 90-minute session, and receive your written output within 5 business days."
+      },
+      {
+        "heading": "Artist Diagnostic — $750",
+        "body": "Deep-dive across sound, image, and positioning, with a written roadmap."
+      },
+      {
+        "heading": "Brand & Web Audit — $950",
+        "body": "Audit of brand, website, and local search, with written findings and next steps."
+      },
+      {
+        "heading": "Activation Concept Sprint — $1,500",
+        "body": "Working session on concept territory, audience, and format, with a concept brief."
+      },
+      {
+        "heading": "The credit",
+        "body": "The full fee is credited toward its package — or toward the activation, for the Sprint — for 90 days from the session."
+      },
+      {
+        "heading": "If no project follows",
+        "body": "You keep the written output. The session stands alone, so there is no refund, and the credit lapses after 90 days."
+      },
+      {
+        "heading": "Booking and payment",
+        "body": "A 50% deposit books the session, balance on delivery. All prices in CAD. Packages are custom scoped after Discovery."
+      }
+    ],
+    "image": "/images/moon-texture.webp"
   }
 }
