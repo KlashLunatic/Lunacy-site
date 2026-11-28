@@ -12,7 +12,7 @@ export default function Portfolio() {
       category: "Events & Installations",
       brief: "Client needed to increase brand awareness and audience engagement through physical, memorable experiences.",
       execution: "Designed and executed immersive event environments and experiential activations, incorporating visual media, sound design, and physical installation.",
-      outcome: "Increased audience engagement by 300%. Strong emotional connection to brand environments. Measurable social media amplification.",
+      outcome: "Strong emotional connection to brand environments. Measurable social media amplification.",
       image: "/images/work-3.webp"
     },
     {
@@ -20,7 +20,7 @@ export default function Portfolio() {
       category: "Digital Media",
       brief: "Brand needed cohesive visual identity and compelling content strategy across digital platforms to increase engagement.",
       execution: "Produced campaign visuals, creative assets, and visual identity systems aligned with brand narrative and target audience.",
-      outcome: "Strengthened brand identity. 250% increase in engagement across digital platforms. Improved audience retention.",
+      outcome: "Strengthened brand identity. Improved audience retention.",
       image: "/images/work-2.webp"
     },
     {
@@ -28,7 +28,7 @@ export default function Portfolio() {
       category: "Live Experiences",
       brief: "Organization needed to create memorable, immersive experiences that deepen audience connection to brand values.",
       execution: "Designed experiential environments integrating sound, visuals, and physical presence to create immersive brand moments.",
-      outcome: "Delivered immersive experiences that increased audience interaction by 400%. Strong brand memorability and repeat attendance.",
+      outcome: "Delivered immersive experiences. Strong brand memorability and repeat attendance.",
       image: "/images/work-1.webp"
     },
     {
