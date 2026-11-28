@@ -40,11 +40,11 @@ function LogoRow({ hidden }: { hidden?: boolean }) {
 export default function LogoMarquee() {
   return (
     <section
-      aria-label="Brands we've worked with"
+      aria-label="Brands I've worked with"
       className="mx-auto max-w-5xl px-4 sm:px-8 py-24 border-b border-border"
     >
       <h2 className="font-display text-4xl font-medium mb-4 text-bone">
-        Brands we&rsquo;ve worked with
+        Brands I&rsquo;ve worked with
       </h2>
       <p className="text-muted mb-12 font-light leading-relaxed max-w-2xl">
         Work for household names across beauty, music, food, spirits, and
