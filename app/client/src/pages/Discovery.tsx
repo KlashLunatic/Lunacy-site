@@ -1,5 +1,6 @@
 import { Link } from "wouter";
 import { ArrowRight } from "lucide-react";
+import { DISCOVERY_TERMS } from "@/lib/site";
 
 const STEPS = [
   {
@@ -23,17 +24,17 @@ const STEPS = [
 const SESSIONS = [
   {
     name: "Artist Diagnostic",
-    price: "$750",
+    price: "$750 CAD",
     body: "Deep-dive across sound, image, and positioning, with a written roadmap.",
   },
   {
     name: "Brand & Web Audit",
-    price: "$950",
+    price: "$950 CAD",
     body: "Audit of brand, website, and local search, with written findings and next steps.",
   },
   {
     name: "Activation Concept Sprint",
-    price: "$1,500",
+    price: "$1,500 CAD",
     body: "Working session on concept territory, audience, and format, with a concept brief.",
   },
 ];
@@ -112,9 +113,21 @@ export default function Discovery() {
               <p className="mt-3 flex-1 leading-relaxed text-mist">
                 {session.body}
               </p>
+              <Link
+                href={`/contact?starting-point=${encodeURIComponent(`${session.name} — ${session.price}`)}`}
+                className="mt-6 inline-flex items-center gap-2 font-cinzel text-sm font-semibold tracking-[0.14em] text-gold transition hover:text-gold-pale"
+              >
+                Start with the {session.name}
+                <ArrowRight className="h-4 w-4" aria-hidden="true" />
+              </Link>
             </article>
           ))}
         </div>
+
+        {/* Approved terms, kept together (LUN-10) */}
+        <p className="mx-auto mt-12 max-w-3xl text-center text-lg leading-relaxed text-mist">
+          {DISCOVERY_TERMS}
+        </p>
 
         {/* The credit */}
         <div className="mx-auto mt-24 max-w-3xl text-center">

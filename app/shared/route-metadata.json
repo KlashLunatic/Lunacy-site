@@ -1,12 +1,12 @@
 {
   "/": {
-    "title": "Lunacy Media \u2014 Brand Identity, Music & Storytelling Studio",
-    "description": "Brand identity, music, and storytelling for artists, founders, and organizations who want to stand out.",
-    "ogTitle": "Lunacy Media | Brand Identity, Music & Storytelling Studio",
-    "ogDescription": "Original IP, story-driven branding, and worldbuilding across music, graphic novels, interactive experience, and cultural strategy.",
+    "title": "Lunacy Media | Brand, Digital & Activations",
+    "description": "Lunacy Media builds brand identities, digital experiences and activations for artists and ambitious businesses.",
+    "ogTitle": "Lunacy Media | Brand, Digital & Activations",
+    "ogDescription": "Your Forever Endeavor. Lunacy Media builds brand identities, digital experiences and activations for artists and ambitious businesses.",
     "h1": "Make your brand a world people want to enter.",
     "eyebrow": "Your Forever Endeavor",
-    "intro": "Brand identity, storytelling, and creative direction for artists and ambitious brands who refuse to blend in.",
+    "intro": "Build worlds, not just brands. Lunacy Media builds brand identities, digital experiences and activations for artists and ambitious businesses.",
     "sections": [
       {
         "heading": "Brands with a point of view",
@@ -25,15 +25,15 @@
     "intro": "Lunacy develops foundational identities, narrative systems, and full creative ecosystems for work that needs to hold attention and meaning.",
     "sections": [
       {
-        "heading": "Build \u2014 Launch Packages",
+        "heading": "Build — Launch Packages",
         "body": "Strategic positioning, visual identity systems, brand guidelines, and logos for ideas in their first visible form."
       },
       {
-        "heading": "Ongoing \u2014 Monthly Support",
+        "heading": "Ongoing — Monthly Support",
         "body": "Web design, interactive experiences, user experience design, and technical implementation that give a brand a durable structure, plus monthly content and maintenance."
       },
       {
-        "heading": "Refresh \u2014 Audit & Refresh",
+        "heading": "Refresh — Audit & Refresh",
         "body": "An integrated refresh of identity, story, characters, cultural strategy, and multi-disciplinary production."
       }
     ],
@@ -41,7 +41,7 @@
   },
   "/work": {
     "title": "Selected Work | Lunacy Media",
-    "description": "Selected case studies from Lunacy Media \u2014 experiential brand activations, digital campaign direction, and brand storytelling work.",
+    "description": "Selected case studies from Lunacy Media — experiential brand activations, digital campaign direction, and brand storytelling work.",
     "ogTitle": "Selected Work | Lunacy Media",
     "ogDescription": "Campaigns, activations, and creative projects showcasing Lunacy Media's approach to building culturally resonant brand experiences.",
     "h1": "Selected Work",
@@ -61,7 +61,7 @@
         "body": "Experiential environments integrating sound, visuals, and physical presence to create immersive brand moments."
       },
       {
-        "heading": "Lunacy Media \u2014 Original Campaign & Worldbuilding",
+        "heading": "Lunacy Media — Original Campaign & Worldbuilding",
         "body": "Cohesive brand identity, visual systems, narrative architecture, and campaign rollout strategy across all platforms."
       }
     ]
@@ -91,10 +91,10 @@
     "image": "/images/worlds-hero.webp"
   },
   "/mythology": {
-    "title": "About Lunacy Media | Lunacy Media",
-    "description": "Learn the story and core beliefs behind Lunacy Media: emotional truth, story-driven branding, evolving identity, and creativity as an evolutionary force.",
-    "ogTitle": "About Lunacy Media | Lunacy Media",
-    "ogDescription": "The story of Lunacy Media, its core beliefs, and the thinking behind its creative practice.",
+    "title": "About | Lunacy Media",
+    "description": "Meet the thinking behind Lunacy Media and learn how previous-role experience informs its creative practice.",
+    "ogTitle": "About | Lunacy Media",
+    "ogDescription": "Meet the thinking behind Lunacy Media and learn how previous-role experience informs its creative practice.",
     "h1": "About Lunacy Media",
     "eyebrow": "ORIGIN / BELIEFS / VISION",
     "intro": "Lunacy Media began as a long-term archive of evolution: a practice of building brands and stories that hold emotional truth, strategy, and collective possibility together.",
@@ -116,12 +116,12 @@
   },
   "/contact": {
     "title": "Start a Project | Lunacy Media",
-    "description": "Contact Lunacy Media in Toronto, Canada to discuss story-driven creative direction, original IP, identity systems, music, and immersive digital experiences.",
+    "description": "Tell Lunacy Media about your project and explore next steps for brand identity, digital experiences or activations.",
     "ogTitle": "Start a Project | Lunacy Media",
-    "ogDescription": "Tell Lunacy Media what you are building, what feels unresolved, and what you want people to take away from your brand.",
+    "ogDescription": "Tell Lunacy Media about your project and explore next steps for brand identity, digital experiences or activations.",
     "h1": "Start a Project",
     "eyebrow": "START A PROJECT",
-    "intro": "Tell us what you are building, what feels unresolved, and what you want people to take away from your brand.",
+    "intro": "Tell us a little about your project. We will reply with the next steps and, if the session is a fit, the pre-work brief and booking details.",
     "sections": [
       {
         "heading": "Contact",
@@ -129,15 +129,15 @@
       },
       {
         "heading": "Response",
-        "body": "Every message is read with care. If the fit is there, you will hear back within 24 business hours."
+        "body": "Tell us a little about your project. We will reply with the next steps and, if the session is a fit, the pre-work brief and booking details."
       }
     ]
   },
   "/discovery": {
-    "title": "Discovery Session | Lunacy Media",
-    "description": "Every Lunacy Media engagement starts with a Discovery Session: Artist Diagnostic $750, Brand & Web Audit $950, or Activation Concept Sprint $1,500, each fully credited toward its package.",
-    "ogTitle": "Discovery Session | Lunacy Media",
-    "ogDescription": "Before a package is scoped, Lunacy diagnoses the world as it stands — and you leave with a written direction, whether or not you build together.",
+    "title": "Discovery Sessions | Lunacy Media",
+    "description": "Explore the Artist Diagnostic, Brand & Web Audit and Activation Concept Sprint. Begin with a 90-minute session and receive a written output.",
+    "ogTitle": "Discovery Sessions | Lunacy Media",
+    "ogDescription": "Explore the Artist Diagnostic, Brand & Web Audit and Activation Concept Sprint. Begin with a 90-minute session and receive a written output.",
     "h1": "Every engagement starts here.",
     "eyebrow": "DISCOVERY SESSION",
     "intro": "Before a package is scoped, we diagnose the world as it stands — and you leave with a written direction, whether or not we build together.",
@@ -147,15 +147,15 @@
         "body": "Start a Project, complete a short pre-work brief, meet for a 90-minute session, and receive your written output within 5 business days."
       },
       {
-        "heading": "Artist Diagnostic — $750",
+        "heading": "Artist Diagnostic — $750 CAD",
         "body": "Deep-dive across sound, image, and positioning, with a written roadmap."
       },
       {
-        "heading": "Brand & Web Audit — $950",
+        "heading": "Brand & Web Audit — $950 CAD",
         "body": "Audit of brand, website, and local search, with written findings and next steps."
       },
       {
-        "heading": "Activation Concept Sprint — $1,500",
+        "heading": "Activation Concept Sprint — $1,500 CAD",
         "body": "Working session on concept territory, audience, and format, with a concept brief."
       },
       {

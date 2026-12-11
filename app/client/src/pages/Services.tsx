@@ -71,14 +71,14 @@ export default function Services() {
               </p>
               <div className="mt-4 flex flex-wrap items-baseline justify-between gap-3">
                 <h3 className="font-display text-2xl font-medium text-bone">
-                  {line.firstLight.name}
+                  {line.discovery.name}
                 </h3>
                 <p className="font-cinzel text-base font-semibold tracking-[0.14em] text-gold">
-                  {line.firstLight.price.toUpperCase()}
+                  {line.discovery.price.toUpperCase()}
                 </p>
               </div>
               <p className="mt-3 leading-relaxed text-mist">
-                {line.firstLight.description}
+                {line.discovery.description}
               </p>
             </div>
 
@@ -95,7 +95,10 @@ export default function Services() {
                   <h3 className="mt-3 font-display text-2xl font-medium leading-snug text-bone">
                     {tier.offer}
                   </h3>
-                  <ul className="mt-6 flex-1 space-y-3">
+                  <p className="mt-4 text-sm italic leading-relaxed text-mist">
+                    Possible scope, agreed in your project proposal.
+                  </p>
+                  <ul className="mt-4 flex-1 space-y-3">
                     {tier.includes.map((item) => (
                       <li key={item} className="flex items-start gap-3 text-[15px] text-mist">
                         <span className="mt-1.5 h-1.5 w-1.5 shrink-0 rounded-full bg-gold" aria-hidden="true" />
@@ -114,7 +117,6 @@ export default function Services() {
             </div>
 
             <p className="mx-auto mt-8 max-w-2xl text-center text-[15px] leading-relaxed text-mist">
-              <span className="text-gold">Best fit — </span>
               {line.bestFit}
             </p>
           </div>
@@ -199,10 +201,11 @@ export default function Services() {
                 How much does it cost?
               </h3>
               <p className="mt-3 leading-relaxed text-mist">
-                Discovery Sessions are $750 for the Artist Diagnostic, $950 for
-                the Brand &amp; Web Audit, and $1,500 for the Activation
-                Concept Sprint, each fully credited toward its package or
-                activation. Packages beyond Discovery are custom scoped.
+                Discovery Sessions are $750 CAD for the Artist Diagnostic,
+                $950 CAD for the Brand &amp; Web Audit, and $1,500 CAD for the
+                Activation Concept Sprint, each fully credited toward its
+                package or activation. Packages beyond Discovery are custom
+                scoped.
               </p>
             </div>
             <div>
@@ -241,11 +244,11 @@ export default function Services() {
           </p>
           <div className="mt-8">
             <Link
-              href="/contact"
-              onClick={() => trackEvent("project_cta_click", "services_contact_click", "services")}
+              href="/discovery"
+              onClick={() => trackEvent("project_cta_click", "services_discovery_click", "services")}
               className="inline-flex items-center justify-center gap-2 rounded-full border border-gold/60 px-8 py-4 text-base font-medium text-gold transition duration-200 hover:border-gold hover:bg-gold hover:text-coal"
             >
-              Start with a Discovery Session <ArrowRight className="h-4 w-4" aria-hidden="true" />
+              Explore Discovery Sessions <ArrowRight className="h-4 w-4" aria-hidden="true" />
             </Link>
           </div>
         </div>

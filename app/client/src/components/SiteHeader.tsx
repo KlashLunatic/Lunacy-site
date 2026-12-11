@@ -2,11 +2,17 @@
  * LunacyMark — the Lunacy Media monogram (gold "lm"; turned over it reads
  * as a trishul). Replaces the old emblem everywhere the brand mark appears.
  */
-export function LunacyMark({ className = "h-8 w-auto" }: { className?: string }) {
+export function LunacyMark({
+  className = "h-8 w-auto",
+  alt = "Lunacy Media logo — the LM monogram; turned over, it becomes a trishul",
+}: {
+  className?: string;
+  alt?: string;
+}) {
   return (
     <img
       src="/images/lm-monogram-gold.png"
-      alt="Lunacy Media logo — the LM monogram; turned over, it becomes a trishul"
+      alt={alt}
       className={`${className} object-contain`}
       loading="eager"
     />
@@ -25,7 +31,10 @@ export default function SiteHeader() {
         aria-label="Primary"
       >
         <a href="/" className="group flex items-center gap-3" aria-label="Lunacy Media — home">
-          <LunacyMark className="h-9 w-auto transition duration-500 group-hover:[filter:drop-shadow(0_0_10px_rgba(212,175,55,0.55))]" />
+          <LunacyMark
+            alt=""
+            className="h-9 w-auto transition duration-500 group-hover:[filter:drop-shadow(0_0_10px_rgba(212,175,55,0.55))]"
+          />
           <span className="font-cinzel text-sm font-semibold tracking-[0.32em] text-bone">
             LUNACY MEDIA
           </span>

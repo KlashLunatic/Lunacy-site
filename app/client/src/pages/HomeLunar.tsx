@@ -39,6 +39,25 @@ function MoonScrim({ className = "" }: { className?: string }) {
   );
 }
 
+/** Approved homepage entry cards (LUN-10, approved Dec 10, 2026). */
+const ENTRY_CARDS = [
+  {
+    name: "Artist Accelerator",
+    body: "Clarify your sound, image and positioning. Start with the Artist Diagnostic: $750 CAD.",
+    startingPoint: "Artist Diagnostic — $750 CAD",
+  },
+  {
+    name: "Small Business Web & Brand",
+    body: "Identify what your brand and website need next. Start with the Brand & Web Audit: $950 CAD.",
+    startingPoint: "Brand & Web Audit — $950 CAD",
+  },
+  {
+    name: "Activations",
+    body: "Shape an experience around your audience. Start with the Activation Concept Sprint: $1,500 CAD.",
+    startingPoint: "Activation Concept Sprint — $1,500 CAD",
+  },
+];
+
 const WHAT_WE_DO = [
   {
     n: "01",
@@ -104,7 +123,7 @@ export default function HomeLunar() {
               <Eyebrow>Your Forever Endeavor</Eyebrow>
             </Reveal>
             <Reveal delay={120}>
-              <h1 className="mt-8 font-cinzel text-6xl font-medium leading-[1.04] text-bone sm:text-7xl lg:text-8xl">
+              <h1 className="mt-8 font-cinzel text-[clamp(2.75rem,8vw,6rem)] font-medium leading-[1.04] text-bone">
                 Make your brand a{" "}
                 <em className="text-gold-shine italic">world</em> people want to
                 enter.
@@ -112,17 +131,20 @@ export default function HomeLunar() {
             </Reveal>
             <Reveal delay={220}>
               <p className="mx-auto mt-8 max-w-2xl text-lg leading-relaxed text-mist sm:text-xl">
-                Brand identity, storytelling, and creative direction for artists
-                and ambitious brands who refuse to blend in.
+                Build worlds, not just brands.
+              </p>
+              <p className="mx-auto mt-4 max-w-2xl text-lg leading-relaxed text-mist sm:text-xl">
+                Lunacy Media builds brand identities, digital experiences and
+                activations for artists and ambitious businesses.
               </p>
             </Reveal>
             <Reveal delay={300}>
               <div className="mt-10 flex flex-col items-center justify-center gap-4 sm:flex-row">
-                <Link href="/contact" className={PILL_GOLD}>
-                  Start with a Discovery Session <ArrowRight className="h-4 w-4" aria-hidden="true" />
+                <Link href="/discovery" className={PILL_GOLD}>
+                  Explore Discovery Sessions <ArrowRight className="h-4 w-4" aria-hidden="true" />
                 </Link>
-                <Link href="/work" className={PILL_GHOST}>
-                  View Work
+                <Link href="/contact" className={PILL_GHOST}>
+                  Start a Project
                 </Link>
               </div>
             </Reveal>
@@ -216,11 +238,28 @@ export default function HomeLunar() {
               </Reveal>
               <Reveal delay={240}>
                 <div className="mt-8">
-                  <Link href="/contact" className={PILL_GOLD}>
-                    Start with a Discovery Session <ArrowRight className="h-4 w-4" aria-hidden="true" />
+                  <Link href="/discovery" className={PILL_GOLD}>
+                    Explore Discovery Sessions <ArrowRight className="h-4 w-4" aria-hidden="true" />
                   </Link>
                 </div>
               </Reveal>
+            </div>
+            <div className="mt-16 grid grid-cols-1 gap-6 md:grid-cols-3">
+              {ENTRY_CARDS.map((card, i) => (
+                <Reveal key={card.name} delay={i * 110}>
+                  <Link
+                    href={`/contact?starting-point=${encodeURIComponent(card.startingPoint)}`}
+                    className="card-lift block h-full rounded-2xl border border-gold/30 bg-black/60 p-8 text-left backdrop-blur-sm transition duration-200 hover:border-gold/60"
+                  >
+                    <h3 className="font-display text-2xl font-medium text-bone">
+                      {card.name}
+                    </h3>
+                    <p className="mt-3 text-[15px] leading-relaxed text-mist">
+                      {card.body}
+                    </p>
+                  </Link>
+                </Reveal>
+              ))}
             </div>
             <Reveal delay={120}>
               <div className="mt-16">
@@ -252,8 +291,8 @@ export default function HomeLunar() {
             </Reveal>
             <Reveal delay={240}>
               <div className="mt-10 flex flex-col items-center justify-center gap-4 sm:flex-row">
-                <Link href="/contact" className={PILL_GOLD}>
-                  Start with a Discovery Session <ArrowRight className="h-4 w-4" aria-hidden="true" />
+                <Link href="/discovery" className={PILL_GOLD}>
+                  Explore Discovery Sessions <ArrowRight className="h-4 w-4" aria-hidden="true" />
                 </Link>
               </div>
             </Reveal>

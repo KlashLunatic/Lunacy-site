@@ -16,27 +16,32 @@ function encodeForm(data: Record<string, string>) {
     .join("&");
 }
 
+const STARTING_POINTS = [
+  "Artist Diagnostic — $750 CAD",
+  "Brand & Web Audit — $950 CAD",
+  "Activation Concept Sprint — $1,500 CAD",
+  "Not sure yet",
+  "General inquiry",
+];
+
 export default function Contact() {
-  const [formData, setFormData] = useState({
-    name: "",
-    email: "",
-    message: "",
-    projectType: "",
-    budgetRange: "",
+  const [formData, setFormData] = useState(() => {
+    const requested = new URLSearchParams(window.location.search).get(
+      "starting-point"
+    );
+    return {
+      name: "",
+      email: "",
+      message: "",
+      projectType:
+        requested && STARTING_POINTS.includes(requested) ? requested : "",
+      budgetRange: "",
+    };
   });
 
   const [isSubmitting, setIsSubmitting] = useState(false);
   const [showSuccess, setShowSuccess] = useState(false);
   const [honeypot, setHoneypot] = useState("");
-
-  const projectTypes = [
-    "Discovery Session",
-    "Artist Accelerator",
-    "Small Business Web & Brand",
-    "Brand Activations",
-    "À la carte project",
-    "Something else",
-  ];
 
   const budgetRanges = [
     "Under $1,000",
@@ -128,8 +133,9 @@ export default function Contact() {
             Start a Project
           </h1>
           <p className="mx-auto mt-6 max-w-xl text-lg leading-relaxed text-mist">
-            Tell us where you are and where the work needs to go. We reply
-            within 24 business hours.
+            Tell us a little about your project. We will reply with the next
+            steps and, if the session is a fit, the pre-work brief and booking
+            details.
           </p>
         </div>
       </section>
@@ -201,7 +207,7 @@ export default function Contact() {
 
             <div>
               <label htmlFor="projectType" className="mb-2 block text-sm text-mist">
-                What are you looking for?
+                Which starting point interests you?
               </label>
               <select
                 id="projectType"
@@ -210,8 +216,8 @@ export default function Contact() {
                 onChange={handleChange}
                 className="w-full rounded-lg border border-white/15 bg-black/40 px-4 py-3 text-bone focus:border-gold focus:outline-none"
               >
-                <option value="">Select an offering</option>
-                {projectTypes.map((type) => (
+                <option value="">Select a starting point</option>
+                {STARTING_POINTS.map((type) => (
                   <option key={type} value={type}>
                     {type}
                   </option>

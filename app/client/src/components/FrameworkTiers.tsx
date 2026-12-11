@@ -32,10 +32,10 @@ export default function FrameworkTiers() {
               DISCOVERY SESSION
             </p>
             <p className="mt-2 text-[15px] font-medium text-bone">
-              {line.firstLight.name}
+              {line.discovery.name}
             </p>
             <p className="mt-1 font-cinzel text-sm font-semibold tracking-[0.14em] text-gold">
-              {line.firstLight.price.toUpperCase()}
+              {line.discovery.price.toUpperCase()}
             </p>
           </div>
 
@@ -58,8 +58,9 @@ export default function FrameworkTiers() {
           </ul>
 
           <p className="mt-6 text-xs leading-relaxed text-mist/70">
-            Every engagement begins with a Discovery Session — the full fee is credited
-            toward the package.
+            Every engagement begins with a 90-minute Discovery Session. Your written
+            output arrives within 5 business days, and the full fee is credited toward
+            its package or activation for 90 days.
           </p>
         </article>
       ))}

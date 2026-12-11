@@ -38,18 +38,25 @@ export type OfferTier = {
   includes: string[];
 };
 
-export type FirstLight = {
+export type DiscoveryEntry = {
   name: string;
   price: string;
   description: string;
 };
+
+/**
+ * Approved Discovery Session terms (LUN-10, approved Dec 10, 2026).
+ * Keep the terms together wherever a session is offered.
+ */
+export const DISCOVERY_TERMS =
+  "Complete a short brief before your 90-minute session. Your written output arrives within 5 business days. The full session fee is credited toward its package or activation for 90 days after the session. If no project follows, you keep the output; the session is not refundable.";
 
 export type ProductLine = {
   id: string;
   name: string;
   description: string;
   keywords: string[];
-  firstLight: FirstLight;
+  discovery: DiscoveryEntry;
   tiers: OfferTier[];
   bestFit: string;
 };
@@ -66,9 +73,9 @@ export const PRODUCT_LINES: ProductLine[] = [
     description:
       "A connected creative system for motivated artists building sound, image, and momentum.",
     keywords: ["Music", "Visuals", "Positioning"],
-    firstLight: {
+    discovery: {
       name: "Artist Diagnostic",
-      price: "$750",
+      price: "$750 CAD",
       description:
         "Deep-dive across sound, image, and positioning, with a written roadmap. Full fee credited toward the package.",
     },
@@ -117,9 +124,9 @@ export const PRODUCT_LINES: ProductLine[] = [
     description:
       "A credible, useful digital presence for owner-operated businesses ready to grow with intention.",
     keywords: ["Brand", "Website", "Local Search"],
-    firstLight: {
+    discovery: {
       name: "Brand & Web Audit",
-      price: "$950",
+      price: "$950 CAD",
       description:
         "Audit of brand, website, and local search, with written findings and next steps. Full fee credited toward the package.",
     },
@@ -166,9 +173,9 @@ export const PRODUCT_LINES: ProductLine[] = [
     description:
       "Activations built as experiences — creative direction, production, and amplification as one system.",
     keywords: ["Concept", "Production", "Amplification"],
-    firstLight: {
+    discovery: {
       name: "Activation Concept Sprint",
-      price: "$1,500",
+      price: "$1,500 CAD",
       description:
         "Working session on concept territory, audience, and format, with a concept brief. Full fee credited toward the activation.",
     },
@@ -206,7 +213,7 @@ export const PRODUCT_LINES: ProductLine[] = [
       },
     ],
     bestFit:
-      "Reserve 20–30% of the total activation budget for social and PR amplification — that is the part that keeps the momentum going long after the event ends.",
+      "Concept, production support and amplification are scoped to the brief, budget and agreed responsibilities.",
   },
 ];
 
