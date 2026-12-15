@@ -188,10 +188,10 @@ export default function About() {
       {/* Previous-role proof (LUN-12 approved wording) */}
       <section className="mx-auto max-w-5xl px-4 sm:px-8 py-16 border-b border-border">
         <p className="text-muted font-light leading-relaxed max-w-3xl">
-          Kyle operated brand activations as Operations Lead through Jam Van
-          Inc. from June 2023 to April 2025, including Clinique Moisture
-          Surge, SHEIN x Harry Potter and Desjardins Roses. These were
-          previous-role projects, not Lunacy Media commissions.
+          Kyle operated brand activations as an Operations Lead from June
+          2023 to April 2025, including Clinique Moisture Surge, SHEIN x
+          Harry Potter and Desjardins Roses. These were previous-role
+          projects, not Lunacy Media commissions.
         </p>
       </section>
 
