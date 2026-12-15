@@ -13,7 +13,7 @@
         "body": "We connect music, original IP, visual systems, and immersive experiences into coherent brands that people can enter and remember."
       }
     ],
-    "image": "/images/moon-hero.webp"
+    "image": "/images/og-image.png"
   },
   "/studio": {
     "title": "Studio Services | Lunacy Media",
@@ -37,7 +37,7 @@
         "body": "An integrated refresh of identity, story, characters, cultural strategy, and multi-disciplinary production."
       }
     ],
-    "image": "/images/moon-texture.webp"
+    "image": "/images/og-image.png"
   },
   "/work": {
     "title": "Selected Work | Lunacy Media",
@@ -88,7 +88,7 @@
         "body": "An immersive psychological experience about misinformation, identity, and the systems that shape what people believe."
       }
     ],
-    "image": "/images/worlds-hero.webp"
+    "image": "/images/og-image.png"
   },
   "/mythology": {
     "title": "About | Lunacy Media",
@@ -112,7 +112,7 @@
         "body": "Creation is a way to reflect, revise, and intentionally reshape what comes next."
       }
     ],
-    "image": "/images/moon-texture.webp"
+    "image": "/images/og-image.png"
   },
   "/contact": {
     "title": "Start a Project | Lunacy Media",
@@ -171,6 +171,6 @@
         "body": "A 50% deposit books the session, balance on delivery. All prices in CAD. Packages are custom scoped after Discovery."
       }
     ],
-    "image": "/images/moon-texture.webp"
+    "image": "/images/og-image.png"
   }
 }

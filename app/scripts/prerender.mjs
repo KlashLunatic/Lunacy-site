@@ -26,7 +26,7 @@ const absoluteUrl = (route) => `https://lunacymedia.ca${route === "/" ? "/" : ro
 
 function metadataHead(route, page) {
   const canonical = absoluteUrl(route);
-  const imageUrl = `https://lunacymedia.ca${page.image || "/images/moon-hero.webp"}`;
+  const imageUrl = `https://lunacymedia.ca${page.image || "/images/og-image.png"}`;
   return `<!-- ROUTE_METADATA_START -->
     <title>${escapeHtml(page.title)}</title>
     <meta name="description" content="${escapeHtml(page.description)}" />
