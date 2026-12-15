@@ -25,7 +25,7 @@ export default function SiteFooter() {
             <span className="font-cinzel text-sm font-semibold tracking-[0.32em] text-bone">
               LUNACY MEDIA
             </span>
-            <p className="mt-1 font-cinzel text-[10px] font-medium tracking-[0.32em] text-gold">
+            <p className="mt-1 font-cinzel text-[10px] font-medium tracking-[0.22em] text-gold sm:tracking-[0.32em]">
               YOUR FOREVER ENDEAVOR
             </p>
           </div>

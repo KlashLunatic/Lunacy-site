@@ -33,7 +33,7 @@ function MoonScrim({ className = "" }: { className?: string }) {
       className={`pointer-events-none absolute inset-0 ${className}`}
       style={{
         background:
-          "radial-gradient(ellipse 70% 62% at 50% 42%, rgba(0,0,0,0.78) 0%, rgba(0,0,0,0.35) 55%, transparent 78%)",
+          "radial-gradient(ellipse 82% 78% at 50% 50%, rgba(0,0,0,0.82) 0%, rgba(0,0,0,0.45) 58%, transparent 82%)",
       }}
     />
   );
