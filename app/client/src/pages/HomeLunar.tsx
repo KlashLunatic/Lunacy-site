@@ -37,7 +37,7 @@ function MoonScrim({ className = "" }: { className?: string }) {
       className={`pointer-events-none absolute inset-0 ${className}`}
       style={{
         background:
-          "radial-gradient(ellipse 82% 78% at 50% 50%, rgba(0,0,0,0.82) 0%, rgba(0,0,0,0.45) 58%, transparent 82%)",
+          "radial-gradient(ellipse 88% 84% at 50% 50%, rgba(0,0,0,0.9) 0%, rgba(0,0,0,0.62) 60%, rgba(0,0,0,0.25) 85%, transparent 100%)",
       }}
     />
   );
@@ -290,6 +290,7 @@ export default function HomeLunar() {
 
         {/* ============ 03 / OUR UNIVERSE — original IP ============ */}
         <section className="relative border-t border-white/10">
+          <MoonScrim />
           <div className="relative mx-auto max-w-6xl px-4 py-28 sm:px-8 sm:py-36">
             <div className="flex flex-wrap items-end justify-between gap-6">
               <div>
@@ -346,8 +347,8 @@ export default function HomeLunar() {
                       className="absolute inset-0 bg-gradient-to-t from-black via-black/25 to-transparent"
                       aria-hidden="true"
                     />
-                    <div className="absolute inset-x-0 bottom-0 flex items-end justify-between p-6">
-                      <div>
+                    <div className="absolute inset-x-0 bottom-0 flex w-full items-end justify-between gap-4 p-6">
+                      <div className="min-w-0">
                         <h3 className="hero-display text-xl font-bold uppercase tracking-wide text-bone">
                           {card.name}
                         </h3>
