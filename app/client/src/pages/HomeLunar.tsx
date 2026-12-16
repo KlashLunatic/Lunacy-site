@@ -288,12 +288,103 @@ export default function HomeLunar() {
 
         {/* Stats parked — Kyle asked to omit until fresh numbers are provided. */}
 
-        {/* ============ 03 / BEGIN ============ */}
+        {/* ============ 03 / OUR UNIVERSE — original IP ============ */}
+        <section className="relative border-t border-white/10">
+          <div className="relative mx-auto max-w-6xl px-4 py-28 sm:px-8 sm:py-36">
+            <div className="flex flex-wrap items-end justify-between gap-6">
+              <div>
+                <Reveal>
+                  <Eyebrow>03 / Our Universe</Eyebrow>
+                </Reveal>
+                <Reveal delay={100}>
+                  <h2 className="hero-display mt-8 max-w-3xl text-[clamp(2.2rem,5.5vw,4.25rem)] font-extrabold uppercase leading-[1.02] text-bone">
+                    Original worlds,{" "}
+                    <em className="text-gold-shine italic">in development</em>
+                  </h2>
+                </Reveal>
+              </div>
+              <Reveal delay={180}>
+                <p className="max-w-sm text-[15px] leading-relaxed text-mist">
+                  A collection of original IP, music, experiences, and ideas
+                  that expand the Lunacy universe.
+                </p>
+              </Reveal>
+            </div>
+
+            <div className="mt-16 grid grid-cols-1 gap-6 sm:grid-cols-3">
+              {[
+                {
+                  name: "Obeah",
+                  category: "Graphic Novel",
+                  img: "/images/ip-obeah.webp",
+                },
+                {
+                  name: "Tammy",
+                  category: "AR / VR Experience",
+                  img: "/images/ip-tammy.webp",
+                },
+                {
+                  name: "The Trisomy",
+                  category: "Music / Mythic Autobiography",
+                  img: "/images/ip-trisomy.webp",
+                },
+              ].map((card, i) => (
+                <Reveal key={card.name} delay={i * 110}>
+                  <Link
+                    href="/worlds"
+                    className="group relative block overflow-hidden border border-white/10"
+                    aria-label={`${card.name} — ${card.category}. Explore the Lunacy universe.`}
+                  >
+                    <img
+                      src={card.img}
+                      alt=""
+                      aria-hidden="true"
+                      loading="lazy"
+                      className="aspect-[2/3] w-full object-cover transition duration-700 group-hover:scale-105"
+                    />
+                    <div
+                      className="absolute inset-0 bg-gradient-to-t from-black via-black/25 to-transparent"
+                      aria-hidden="true"
+                    />
+                    <div className="absolute inset-x-0 bottom-0 flex items-end justify-between p-6">
+                      <div>
+                        <h3 className="hero-display text-xl font-bold uppercase tracking-wide text-bone">
+                          {card.name}
+                        </h3>
+                        <p className="mt-1.5 text-[11px] font-semibold uppercase tracking-[0.28em] text-gold">
+                          {card.category}
+                        </p>
+                      </div>
+                      <ArrowUpRight
+                        className="h-5 w-5 shrink-0 text-gold transition duration-300 group-hover:translate-x-0.5 group-hover:-translate-y-0.5"
+                        aria-hidden="true"
+                      />
+                    </div>
+                  </Link>
+                </Reveal>
+              ))}
+            </div>
+
+            <Reveal delay={160}>
+              <div className="mt-12">
+                <Link
+                  href="/worlds"
+                  className="inline-flex items-center gap-2 border-b border-gold/60 pb-1.5 text-sm font-semibold uppercase tracking-[0.18em] text-gold transition duration-200 hover:border-gold hover:text-gold-pale"
+                >
+                  View all projects
+                  <ArrowUpRight className="h-4 w-4" aria-hidden="true" />
+                </Link>
+              </div>
+            </Reveal>
+          </div>
+        </section>
+
+        {/* ============ 04 / BEGIN ============ */}
         <section className="relative border-t border-white/10">
           <MoonScrim />
           <div className="relative mx-auto max-w-3xl px-4 py-28 text-center sm:px-8 sm:py-36">
             <Reveal>
-              <Eyebrow>03 / Begin</Eyebrow>
+              <Eyebrow>04 / Begin</Eyebrow>
             </Reveal>
             <Reveal delay={100}>
               <h2 className="hero-display mt-8 text-[clamp(2.2rem,5.5vw,4.25rem)] font-extrabold uppercase leading-[1.02] text-bone">
