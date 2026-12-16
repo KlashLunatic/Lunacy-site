@@ -17,6 +17,8 @@
   --font-cinzel: "Italiana", "Georgia", serif;
   --font-accent: "Cormorant Garamond", "Georgia", serif;
   --font-sans: "Jost", ui-sans-serif, system-ui, sans-serif;
+  /* Archivo Expanded — mockup-direction display type (phase two, Dec 15) */
+  --font-hero: "Archivo", "Jost", ui-sans-serif, sans-serif;
 
   --color-coal: #000000;
   --color-mist: #b9b3a7;
@@ -646,4 +648,11 @@ a:hover::before, button:hover::before {
 a:focus-visible, button:focus-visible, [role="button"]:focus-visible {
   outline: 2px solid #d4af37;
   outline-offset: 3px;
+}
+
+/* Phase-two hero display type: wide grotesque in the mockup direction */
+.hero-display {
+  font-family: var(--font-hero);
+  font-stretch: 121%;
+  letter-spacing: 0.005em;
 }

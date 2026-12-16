@@ -1,6 +1,7 @@
 import { Link } from "wouter";
 import {
   ArrowRight,
+  ArrowUpRight,
   Award,
   BookOpen,
   Compass,
@@ -110,40 +111,60 @@ export default function HomeLunar() {
       <GiantMoon />
 
       <div className="relative z-10">
-        {/* ============ HERO ============ */}
+        {/* ============ HERO — phase-two mockup direction (Dec 15) ============ */}
         <section className="relative overflow-hidden">
-          {/* scrim: dark behind the headline for WCAG AA contrast — the giant
-              moon's limb arcs across the lower hero behind the copy */}
+          {/* sculptural portrait with celestial ring, right of frame */}
+          <img
+            src="/images/hero-portrait.webp"
+            alt=""
+            aria-hidden="true"
+            className="pointer-events-none absolute inset-0 h-full w-full object-cover object-[74%_center]"
+          />
+          {/* scrims: black from the left for headline contrast, fade to
+              black at the base so the hero melts into the page */}
           <div
-            className="absolute inset-0 bg-gradient-to-b from-black/80 via-black/35 to-transparent"
+            className="absolute inset-0 bg-gradient-to-r from-black via-black/65 to-transparent"
             aria-hidden="true"
           />
-          <div className="relative mx-auto max-w-5xl px-4 pb-28 pt-24 text-center sm:px-8 sm:pt-36">
+          <div
+            className="absolute inset-x-0 bottom-0 h-44 bg-gradient-to-t from-black to-transparent"
+            aria-hidden="true"
+          />
+          <div className="relative mx-auto max-w-6xl px-4 pb-36 pt-28 sm:px-8 sm:pt-40">
             <Reveal>
-              <Eyebrow>Your Forever Endeavor</Eyebrow>
+              <p className="text-xs font-semibold uppercase tracking-[0.42em] text-gold">
+                <span aria-hidden="true">✦&nbsp;&nbsp;</span>Your Forever Endeavor
+              </p>
             </Reveal>
             <Reveal delay={120}>
-              <h1 className="mt-8 font-cinzel text-[clamp(2.75rem,8vw,6rem)] font-medium leading-[1.04] text-bone">
+              <h1 className="hero-display mt-8 max-w-3xl text-[clamp(2.6rem,7vw,5.75rem)] font-extrabold uppercase leading-[0.98] text-bone">
                 Make your brand a{" "}
-                <em className="text-gold-shine italic">world</em> people want to
-                enter.
+                <em className="text-gold-shine italic">world</em> people want
+                to enter<span className="text-gold">.</span>
               </h1>
             </Reveal>
             <Reveal delay={220}>
-              <p className="mx-auto mt-8 max-w-2xl text-lg leading-relaxed text-mist sm:text-xl">
+              <p className="mt-8 max-w-xl text-lg leading-relaxed text-mist sm:text-xl">
                 Build worlds, not just brands.
               </p>
-              <p className="mx-auto mt-4 max-w-2xl text-lg leading-relaxed text-mist sm:text-xl">
+              <p className="mt-4 max-w-xl text-lg leading-relaxed text-mist sm:text-xl">
                 Lunacy Media builds brand identities, digital experiences and
                 activations for artists and ambitious businesses.
               </p>
             </Reveal>
             <Reveal delay={300}>
-              <div className="mt-10 flex flex-col items-center justify-center gap-4 sm:flex-row">
-                <Link href="/discovery" className={PILL_GOLD}>
-                  Explore Discovery Sessions <ArrowRight className="h-4 w-4" aria-hidden="true" />
+              <div className="mt-12 flex flex-wrap items-center gap-x-10 gap-y-6">
+                <Link
+                  href="/discovery"
+                  className="inline-flex items-center gap-3 border border-gold/70 bg-black/40 px-8 py-4 text-sm font-semibold uppercase tracking-[0.18em] text-gold backdrop-blur-sm transition duration-200 hover:bg-gold hover:text-black hover:shadow-[0_0_36px_rgba(212,175,55,0.4)]"
+                >
+                  Explore Discovery Sessions{" "}
+                  <ArrowUpRight className="h-4 w-4" aria-hidden="true" />
                 </Link>
-                <Link href="/contact" className={PILL_GHOST}>
+                <Link
+                  href="/contact"
+                  className="inline-flex items-center gap-2 border-b border-gold/60 pb-1.5 text-sm font-semibold uppercase tracking-[0.18em] text-gold transition duration-200 hover:border-gold hover:text-gold-pale"
+                >
                   Start a Project
                 </Link>
               </div>
