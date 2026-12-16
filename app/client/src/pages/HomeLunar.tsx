@@ -13,6 +13,8 @@ import FrameworkTiers from "@/components/FrameworkTiers";
 import GiantMoon from "@/components/GiantMoon";
 import Reveal from "@/components/Reveal";
 
+const RECT_GOLD =
+  "inline-flex items-center justify-center gap-3 border border-gold/70 bg-black/40 px-8 py-4 text-sm font-semibold uppercase tracking-[0.18em] text-gold backdrop-blur-sm transition duration-200 hover:bg-gold hover:text-black hover:shadow-[0_0_36px_rgba(212,175,55,0.4)]";
 const PILL_GOLD =
   "inline-flex items-center justify-center gap-2 rounded-full border border-gold/60 bg-black/55 px-8 py-4 text-base font-medium text-gold backdrop-blur-sm transition duration-200 hover:border-gold hover:bg-gold hover:text-black hover:shadow-[0_0_36px_rgba(212,175,55,0.4)]";
 const PILL_GHOST =
@@ -20,7 +22,8 @@ const PILL_GHOST =
 
 function Eyebrow({ children }: { children: React.ReactNode }) {
   return (
-    <p className="font-cinzel text-xs font-semibold tracking-[0.32em] text-gold">
+    <p className="text-xs font-semibold uppercase tracking-[0.42em] text-gold">
+      <span aria-hidden="true">✦&nbsp;&nbsp;</span>
       {children}
     </p>
   );
@@ -190,18 +193,17 @@ export default function HomeLunar() {
         {/* ============ 01 / WHAT WE DO ============ */}
         <section className="relative mx-auto max-w-6xl px-4 py-28 sm:px-8 sm:py-36">
           <MoonScrim />
-          <div className="relative text-center">
+          <div className="relative">
             <Reveal>
               <Eyebrow>01 / What We Do</Eyebrow>
             </Reveal>
             <Reveal delay={100}>
-              <h2 className="mx-auto mt-6 max-w-3xl font-cinzel text-5xl font-medium leading-[1.06] text-bone sm:text-6xl">
-                Everything your brand needs,{" "}
-                <em className="italic text-gold">under one roof</em>
+              <h2 className="hero-display mt-8 max-w-4xl text-[clamp(2.2rem,5.5vw,4.25rem)] font-extrabold uppercase leading-[1.02] text-bone">
+                We build worlds that move people<span className="text-gold">.</span>
               </h2>
             </Reveal>
             <Reveal delay={180}>
-              <p className="mx-auto mt-6 max-w-2xl text-lg leading-relaxed text-mist">
+              <p className="mt-6 max-w-2xl text-lg leading-relaxed text-mist">
                 Stop juggling five different agencies. Lunacy handles your strategy,
                 sound, visuals, and story as one connected system — so everything
                 stays consistent and on-brand.
@@ -209,21 +211,15 @@ export default function HomeLunar() {
             </Reveal>
           </div>
 
-          <div className="relative mt-16 grid grid-cols-1 gap-6 md:grid-cols-2 lg:grid-cols-3">
+          <div className="relative mt-20 grid grid-cols-1 gap-x-12 gap-y-14 md:grid-cols-2 lg:grid-cols-3">
             {WHAT_WE_DO.map((card, i) => (
               <Reveal key={card.n} delay={(i % 3) * 110}>
-                <article className="card-lift relative h-full overflow-hidden rounded-2xl border border-white/10 bg-black/60 p-8 backdrop-blur-sm">
-                  <span
-                    className="pointer-events-none absolute -top-2 right-4 font-cinzel text-7xl italic text-white/[0.07]"
-                    aria-hidden="true"
-                  >
-                    {card.n}
-                  </span>
-                  <card.icon className="h-7 w-7 text-gold" aria-hidden="true" />
-                  <h3 className="mt-6 font-display text-2xl font-medium text-bone">
+                <article className="relative h-full border-t border-white/12 pt-8">
+                  <card.icon className="h-8 w-8 text-gold" strokeWidth={1.25} aria-hidden="true" />
+                  <h3 className="hero-display mt-6 text-lg font-bold uppercase tracking-wide text-bone">
                     {card.title}
                   </h3>
-                  <p className="mt-2 font-cinzel text-xs font-semibold tracking-[0.28em] text-gold">
+                  <p className="mt-2 text-xs font-semibold uppercase tracking-[0.28em] text-gold">
                     {card.sub}
                   </p>
                   <p className="mt-3 text-[15px] leading-relaxed text-mist">{card.body}</p>
@@ -245,9 +241,9 @@ export default function HomeLunar() {
                 <Eyebrow>02 / The Offerings</Eyebrow>
               </Reveal>
               <Reveal delay={100}>
-                <h2 className="mx-auto mt-6 max-w-3xl font-cinzel text-5xl font-medium leading-[1.06] text-bone sm:text-6xl">
+                <h2 className="hero-display mx-auto mt-8 max-w-4xl text-[clamp(2.2rem,5.5vw,4.25rem)] font-extrabold uppercase leading-[1.02] text-bone">
                   Three lines of work,{" "}
-                  <em className="italic text-gold">one way in</em>
+                  <em className="text-gold-shine italic">one way in</em>
                 </h2>
               </Reveal>
               <Reveal delay={180}>
@@ -259,7 +255,7 @@ export default function HomeLunar() {
               </Reveal>
               <Reveal delay={240}>
                 <div className="mt-8">
-                  <Link href="/discovery" className={PILL_GOLD}>
+                  <Link href="/discovery" className={RECT_GOLD}>
                     Explore Discovery Sessions <ArrowRight className="h-4 w-4" aria-hidden="true" />
                   </Link>
                 </div>
@@ -300,8 +296,8 @@ export default function HomeLunar() {
               <Eyebrow>03 / Begin</Eyebrow>
             </Reveal>
             <Reveal delay={100}>
-              <h2 className="mt-6 font-cinzel text-5xl font-medium leading-[1.06] text-bone sm:text-6xl">
-                Every project starts <em className="italic text-gold">the same way.</em>
+              <h2 className="hero-display mt-8 text-[clamp(2.2rem,5.5vw,4.25rem)] font-extrabold uppercase leading-[1.02] text-bone">
+                Every project starts <em className="text-gold-shine italic">the same way.</em>
               </h2>
             </Reveal>
             <Reveal delay={180}>
@@ -312,7 +308,7 @@ export default function HomeLunar() {
             </Reveal>
             <Reveal delay={240}>
               <div className="mt-10 flex flex-col items-center justify-center gap-4 sm:flex-row">
-                <Link href="/discovery" className={PILL_GOLD}>
+                <Link href="/discovery" className={RECT_GOLD}>
                   Explore Discovery Sessions <ArrowRight className="h-4 w-4" aria-hidden="true" />
                 </Link>
               </div>
